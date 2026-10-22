@@ -5,7 +5,7 @@
   File: index.html
   Project: The Rio Flows | Functional fitness studio and programs
   Created: 10.08.2026
-  Updated: 10.13.2026
+  Updated: 10.22.2026
   Author: Faro Digital Studio
 -->
 
@@ -83,12 +83,12 @@
       --nav-color:#1d1f26; --nav-hover-color:#00687a; --nav-dropdown-hover-color:#00687a; }
     .light-background { --background-color:#f3f7f7; }
     .dark-background { --background-color:#1d1f26; --heading-color:#fff; --default-color:#fff; }
-    .header .logo .sitename { color:var(--accent-color); font:700 clamp(17px,2vw,24px) var(--heading-font); white-space:nowrap; }
+    .header .logo .sitename { color:var(--accent-color); font:700 clamp(17px,2vw,24px) "Open Sans",sans-serif; white-space:nowrap; }
     .header .logo img { width:36px; height:36px; object-fit:contain; }
     .mobile-nav-toggle { border:0; background:transparent; padding:8px; }
     .hero { min-height:65vh; }
     .hero:before { display:none; }
-    .hero h1 { font-size:clamp(42px,7vw,80px); font-weight:700; margin:0 0 20px; }
+    .hero h1 { font-family:"Open Sans",sans-serif; font-variant-ligatures:none; letter-spacing:-.04em; font-size:clamp(42px,7vw,80px); font-weight:700; margin:0 0 20px; }
     .hero p { max-width:660px; }
     .hero .rio-eyebrow { font-size:14px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:16px; color:#fff; }
     .hero img.rio-emblem { position:static; width:min(100%,320px); height:auto; object-fit:contain; margin:auto; }
@@ -147,6 +147,108 @@
     #founding-signup #mlb2-47077555 .ml-form-embedSubmit button:hover { background:#005361!important; }
     #founding-signup input:focus-visible { outline:3px solid #00687a; outline-offset:3px; }
     .rio-signup-note { margin:12px 0 0; font-size:14px; line-height:1.6; }
+
+    /* Image slots: add the named PNGs to assets/img. Missing images hide until supplied.
+       These layout additions can move to main.css with the brand bridge. */
+    [data-image-slot][hidden] { display:none!important; }
+    .rio-hero-art { margin:0; }
+    .hero img.rio-emblem { display:block; width:100%; max-width:380px; max-height:400px; }
+    .rio-photo { margin:28px 0 0; }
+    .rio-photo img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:14px; }
+    #classes > .container > .row { align-items:center; }
+    .rio-status { padding:clamp(24px,4vw,48px); border-radius:0 16px 16px 0; background:#fff; }
+    .rio-status h3 { margin-bottom:20px; }
+    .rio-status p:not(.rio-kicker) { line-height:1.8; margin-bottom:28px; }
+    .rio-training { margin-top:40px; padding:clamp(24px,4vw,40px); border-radius:16px; background:#1d1f26; color:#e1e7e8; }
+    .rio-training h3 { color:#fff; font-size:24px; }
+    .rio-training .rio-icon,.rio-open-flow .rio-kicker { color:#75c5c6; }
+    .rio-training p { max-width:900px; line-height:1.75; }
+    .rio-open-flow { background:#1d1f26; }
+    .rio-open-flow h2 { font-size:clamp(30px,4vw,44px); }
+    .rio-open-flow p { line-height:1.75; }
+    .rio-open-flow .rio-photo { margin-top:0; }
+    @media(max-width:991px) { .hero img.rio-emblem { max-width:300px; max-height:300px; } }
+    @media(max-width:575px) { .hero img.rio-emblem { max-width:240px; max-height:260px; } .rio-status { padding:24px; } }
+
+    /* Aligned image rows and training-path tiles. */
+    .rio-section-heading { margin-bottom:28px; max-width:760px; }
+    .rio-section-heading h2 { margin-bottom:12px; }
+    .rio-section-heading p { margin:0; line-height:1.65; }
+    #classes .rio-class-row { align-items:stretch; }
+    .rio-class-row .rio-photo { margin:0; height:100%; }
+    .rio-class-row .rio-photo img { height:100%; min-height:320px; aspect-ratio:3/2; }
+    .rio-class-row .rio-status { height:100%; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; border-radius:14px; }
+    .rio-faq-row { align-items:start; }
+    .rio-faq-row .rio-photo { margin:0; }
+    .rio-faq-row .rio-photo img { width:100%; height:auto; aspect-ratio:auto; object-fit:contain; }
+    .rio-faq-row details:first-child { padding-top:0; }
+    .rio-faq-row summary { line-height:1.6; }
+    .rio-training { margin-top:32px; background:linear-gradient(120deg,#1d1f26 40%,#203339); border:1px solid #33454b; }
+    .rio-training-heading { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .rio-training .rio-kicker { color:#8dd5d4; margin:0 0 12px; }
+    .rio-training h3 { font-size:clamp(25px,3vw,34px); margin:0; }
+    .rio-development { flex-shrink:0; padding:7px 12px; border:1px solid #607779; border-radius:30px; color:#c6dedf; font-size:12px; letter-spacing:.04em; }
+    .rio-training .rio-training-intro { margin:18px 0 28px; max-width:740px; }
+    .rio-path-grid { display:grid; grid-template-columns:1fr; gap:12px; }
+    .rio-path-card { padding:24px; border:1px solid #4a6369; border-radius:12px; background:rgba(255,255,255,.035); }
+    .rio-path-card h4 { display:flex; align-items:center; gap:16px; color:#fff; font-size:21px; margin:0 0 18px; }
+    .rio-path-emblem { display:grid; place-items:center; width:64px; height:64px; flex:0 0 64px; border:1px solid #6caaad; border-radius:50%; color:#a1e5e2; background:#233e44; box-shadow:0 0 0 5px rgba(117,197,198,.045); }
+    .rio-path-emblem svg { width:48px; height:48px; }
+    .rio-training .rio-path-card p { margin:0 0 22px; font-size:15px; line-height:1.65; }
+    .rio-path-label { display:flex; align-items:center; gap:8px; padding-top:16px; border-top:1px solid #42565d; color:#9ed3d4; font-size:13px; }
+    .rio-training .rio-training-note { margin:24px 0 0; color:#bfcdd1; font-size:14px; }
+    @media(max-width:991px) {
+      .rio-class-row .rio-photo img { height:auto; min-height:0; }
+      .rio-path-card { padding:20px; }
+      .rio-path-card h4 { gap:12px; font-size:18px; }
+      .rio-path-emblem { width:48px; height:48px; flex-basis:48px; }
+      .rio-path-emblem svg { width:38px; height:38px; }
+      .rio-faq-row .rio-photo { max-width:640px; }
+    }
+    @media(max-width:767px) {
+      .rio-training-heading { align-items:flex-start; flex-direction:column; gap:14px; }
+      .rio-path-grid { grid-template-columns:1fr; gap:14px; }
+      .rio-path-card h4 { font-size:21px; margin-bottom:12px; }
+      .rio-training .rio-path-card p { margin-bottom:16px; }
+      .rio-section-heading { margin-bottom:24px; }
+    }
+
+    /* Final layout refinements: footer, image sizing, expandable training paths. */
+    body.index-page { min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
+    body.index-page > main { flex:1 0 auto; }
+    #footer.footer { margin-top:auto; padding:24px 0; border-top:1px solid #d9e2e4; background:#f3f7f7; }
+    #footer .copyright { margin-top:0; padding:0 12px; background:transparent; border:0; }
+    #footer .copyright p { margin:0; line-height:1.75; }
+    .rio-accent { color:var(--accent-color); }
+    .rio-training .rio-accent,.dark-background .rio-accent { color:#8dd5d4; }
+    .rio-path-card { display:grid; grid-template-columns:minmax(230px, .85fr) minmax(0,1.4fr); align-items:center; gap:24px; padding:20px 24px; }
+    .rio-path-card h4 { margin:0; }
+    .rio-training .rio-path-card p { margin:0; font-size:16px; }
+    .rio-training .rio-training-note { max-width:900px; line-height:1.75; }
+    .rio-training-note strong { color:#fff; }
+    @media(min-width:992px) {
+      .rio-class-row > .col-lg-6:first-child { display:flex; }
+      .rio-class-row .rio-photo { position:relative; inset:auto; flex:1; width:100%; min-height:320px; height:auto; overflow:hidden; border-radius:14px; }
+      .rio-class-row .rio-photo img { position:absolute; inset:0; width:100%; height:100%; min-height:0; aspect-ratio:auto; object-fit:cover; object-position:center 45%; }
+      .rio-class-row .rio-status { min-height:320px; }
+    }
+    @media(max-width:767px) {
+      .rio-path-card { grid-template-columns:1fr; gap:12px; padding:20px; }
+      .rio-path-card h4 { margin:0; }
+      .rio-training .rio-path-card p { margin:0; }
+    }
+
+    /* Keep the photo wrapper in normal flow so its desktop height cannot collapse. */
+    .rio-path-card { grid-template-columns:minmax(230px,.85fr) minmax(0,1.4fr) 48px; }
+    .rio-path-detail { display:block; margin-top:6px; color:#bfced2; font-size:14px; }
+    .rio-path-shield { display:block; width:40px; color:#7db6b9; justify-self:end; }
+    .rio-path-shield svg { display:block; width:100%; height:auto; }
+    @media(max-width:767px) {
+      .rio-path-card { grid-template-columns:minmax(0,1fr) 32px; }
+      .rio-path-card h4 { grid-column:1; grid-row:1; }
+      .rio-path-card > p { grid-column:1 / -1; grid-row:2; }
+      .rio-path-shield { grid-column:2; grid-row:1; width:28px; }
+    }
   </style>
   <!-- MailerLite Universal: account and form IDs are public embed identifiers. -->
   <script>
@@ -170,11 +272,12 @@
       <nav id="navmenu" class="navmenu" aria-label="Main navigation">
         <ul id="primary-navigation">
           <li><a href="#classes">Classes</a></li>
+          <li><a href="#open-flow">Events</a></li>
           <li><a href="#philosophy">Philosophy</a></li>
         </ul>
         <button type="button" class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false"></button>
       </nav>
-      <a class="btn-getstarted" href="#founding-list">Join Early</a>
+      <a class="btn-getstarted" href="#founding-list">Join</a>
     </div>
   </header>
 
@@ -187,12 +290,15 @@
             <h1 id="hero-title">Move different.</h1>
             <p>Flow as fitness.<br>Movement as adaptation.</p>
             <div class="d-flex flex-wrap gap-3 mt-4">
-              <a href="#founding-list" class="btn-get-started rio-primary"><i class="bi bi-people" aria-hidden="true"></i> Join Early</a>
+              <a href="#founding-list" class="btn-get-started rio-primary"><i class="bi bi-people" aria-hidden="true"></i> Join</a>
               <a href="#classes" class="rio-hero-link">Explore Classes <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
             </div>
           </div>
           <div class="col-lg-4 text-center">
-            <img class="rio-emblem" src="assets/img/4.png" width="2000" height="2000" alt="The Rio Flows river R emblem" fetchpriority="high">
+            <!-- Existing transparent flow illustration; replace with your own photograph when ready. -->
+            <figure class="rio-hero-art" data-image-slot>
+              <img class="rio-emblem" src="assets/img/hero-flow.png" width="1024" height="1024" alt="Illustration of a flowing saber movement" fetchpriority="high" onerror="this.closest('[data-image-slot]').hidden=true">
+            </figure>
           </div>
         </div>
       </div>
@@ -202,12 +308,12 @@
       <div class="container">
         <div class="row gy-4">
           <div class="col-lg-5">
-            <h2 id="intro-title">Train awareness.<br>Move with intention.</h2>
+            <h2 id="intro-title">Train <span class="rio-accent">awareness.</span><br>Move with intention.</h2>
           </div>
           <div class="col-lg-7 content">
             <p>Learn how bodies and objects move through space.</p>
-            <p>Staff, mace, saber, pole and dance are different languages of flow. Our gym brings them together through skill, exploration and shared practice.</p>
-            <p>Rooted in the RGV. Open to curious beginners, experienced movers and anyone ready to explore.</p>
+            <p>Follow momentum. Find control. Turn familiar movements into new possibilities through <strong class="rio-accent">practice, curiosity</strong> and <strong class="rio-accent">play.</strong></p>
+            <p>A movement community in Harlingen, open to first-timers, lifelong practitioners and anyone ready to move different.</p>
           </div>
         </div>
       </div>
@@ -215,16 +321,21 @@
 
     <section id="classes" class="section light-background" aria-labelledby="classes-title">
       <div class="container">
-        <div class="row gy-4">
-          <div class="col-lg-5">
-            <h2 id="classes-title">Classes &amp; practice</h2>
-            <p>Build your practice with introductory classes and pop-ups around Harlingen and La Feria.</p>
+        <div class="rio-section-heading">
+          <h2 id="classes-title">Classes &amp; practice</h2>
+          <p>Build your practice with introductory classes and pop-ups around Harlingen and La Feria.</p>
+        </div>
+        <div class="row g-4 rio-class-row">
+          <div class="col-lg-6">
+            <figure class="rio-photo" data-image-slot>
+              <img src="assets/img/classes-community.png" width="1536" height="1024" alt="Concept of a shared movement studio with a staff class and independent flow practice" loading="lazy" decoding="async" onerror="this.closest('[data-image-slot]').hidden=true">
+            </figure>
           </div>
-          <div class="col-lg-7">
-            <div class="rio-status mb-4">
+          <div class="col-lg-6">
+            <div class="rio-status">
               <p class="rio-kicker">Staff Fundamentals</p>
               <h3><i class="bi bi-calendar-event rio-icon" aria-hidden="true"></i>Intro to Staff</h3>
-              <p>Learn the foundations of staff movement: grip, control and connecting your first patterns. We provide equipment. See the Eventbrite listing for the date, location and ticket details.</p>
+              <p>Learn the foundations of staff movement: grip, control and connecting your first patterns. We provide equipment. Sign up on Eventbrite.</p>
               <a class="rio-button" href="https://www.eventbrite.com/e/2003345723989?aff=oddtdtcreator" target="_blank" rel="noopener noreferrer" aria-label="Register for Intro to Staff on Eventbrite">Register <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
               <!-- Future: link to a dedicated Staff Fundamentals / Intro to Staff page.
                    Keep Eventbrite as the registration destination.
@@ -233,21 +344,59 @@
           </div>
         </div>
 
-        <div class="row gy-4 mt-4">
-          <div class="col-md-4"><article class="rio-card">
-            <h3><i class="bi bi-arrow-repeat rio-icon" aria-hidden="true"></i>Tools in motion</h3>
-            <p>Steel mace, staff and saber. Explore strength, coordination and the art of working with momentum.</p>
-          </article></div>
-          <div class="col-md-4"><article class="rio-card">
-            <h3><i class="bi bi-soundwave rio-icon" aria-hidden="true"></i>Creative movement</h3>
-            <p>Freestyle dance, gloving and object manipulation. Connect technique with rhythm, curiosity and personal style.</p>
-          </article></div>
-          <div class="col-md-4"><article class="rio-card">
-            <h3><i class="bi bi-people rio-icon" aria-hidden="true"></i>Room to explore</h3>
-            <p>Coming with the gym: open-floor practice, mobility and community jams. Guest workshops and pole will expand the program as it grows.</p>
-          </article></div>
+        <div class="rio-training" aria-labelledby="training-title">
+          <div class="rio-training-heading">
+            <div>
+              <p class="rio-kicker">Training paths &amp; badges</p>
+              <h3 id="training-title">Build your skills.<br><span class="rio-accent">Track your progress.</span></h3>
+            </div>
+          </div>
+          <p class="rio-training-intro">Build your foundations, connect your skills and work toward badges that recognize what you can do.</p>
+          <div class="rio-path-grid">
+            <article class="rio-path-card">
+              <h4><span class="rio-path-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 48 28-32"/><path d="m29 35 6-7" stroke-width="5"/></svg></span>Staff Master</h4>
+              <p>Build fluid rotations, transitions and open-palm control.<span class="rio-path-detail">Bring it together in a sequence that shows command beyond the grip.</span></p>
+            <span class="rio-path-shield" aria-hidden="true"><svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 3 35 9v13c0 10-9 17-15 21C14 39 5 32 5 22V9Z"/><path d="m13 23 5 5 10-12"/></svg></span>
+            </article>
+            <article class="rio-path-card">
+              <h4><span class="rio-path-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m20 49 19-26"/><circle cx="43" cy="18" r="9"/></svg></span>Mace Wielder</h4>
+              <p>Develop strength, balance and control with an offset load.<span class="rio-path-detail">Connect deliberate swings into smooth, controlled movement.</span></p>
+            <span class="rio-path-shield" aria-hidden="true"><svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 3 35 9v13c0 10-9 17-15 21C14 39 5 32 5 22V9Z"/><path d="m13 23 5 5 10-12"/></svg></span>
+            </article>
+            <article class="rio-path-card">
+              <h4><span class="rio-path-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M35 9v46M26 55h18"/><circle cx="25" cy="22" r="4"/><path d="m25 28 8-4m-8 4-2 12 12 7m-12-7-9 9"/></svg></span>Aeronaut</h4>
+              <p>Build grip, body control and equipment-specific technique, starting with pole.<span class="rio-path-detail">Work toward Rio Flows clearance for independent practice on each apparatus.</span></p>
+            <span class="rio-path-shield" aria-hidden="true"><svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 3 35 9v13c0 10-9 17-15 21C14 39 5 32 5 22V9Z"/><path d="m13 23 5 5 10-12"/></svg></span>
+            </article>
+            <article class="rio-path-card">
+              <h4><span class="rio-path-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 12v29" stroke-width="4"/><path d="M27 42h10M29 45v9h6v-9"/></svg></span>Jedi Knight</h4>
+              <p>Explore saber forms through footwork, precision and flow.<span class="rio-path-detail">Connect technique and expression into a style of your own.</span></p>
+            <span class="rio-path-shield" aria-hidden="true"><svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 3 35 9v13c0 10-9 17-15 21C14 39 5 32 5 22V9Z"/><path d="m13 23 5 5 10-12"/></svg></span>
+            </article>
+          </div>
+          <p class="rio-training-note"><strong>Skills unlock access.</strong> Independent use of designated equipment, including poles, will require its specific skills sign-off.<br>A badge in one discipline won’t qualify you for another.</p>
         </div>
 
+      </div>
+    </section>
+
+    <section id="open-flow" class="section dark-background rio-open-flow" aria-labelledby="open-flow-title">
+      <div class="container">
+        <div class="row align-items-center gy-4 gx-lg-5">
+          <div class="col-lg-5">
+            <p class="rio-kicker">Shared space. Individual expression.</p>
+            <h2 id="open-flow-title">Open floor.<br><span class="rio-accent">Endless possibilities.</span></h2>
+            <p class="rio-section-lead">Bring your flow. Find your people.</p>
+            <p>Open Flow is our weekly community gathering: local music, shared movement and room to connect. Make a night of it.</p>
+            <p>Planned for weekend evenings, with entry included in select memberships.</p>
+            <a class="rio-button" href="#founding-list">Get Event Updates <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="col-lg-7">
+            <figure class="rio-photo" data-image-slot>
+              <img src="assets/img/open-flow-night.png" width="1536" height="1024" alt="Concept of an evening community flow session in a softly lit open studio" loading="lazy" decoding="async" onerror="this.closest('[data-image-slot]').hidden=true">
+            </figure>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -289,7 +438,7 @@
             <p class="mb-0">A home for flow in Harlingen. Target opening: January 2027.</p>
           </div>
           <div id="founding-signup" class="rio-signup-slot">
-            <!-- Managed in MailerLite. Keep one inline embed; Join Early links scroll here.
+            <!-- Managed in MailerLite. Keep one inline embed; Join links scroll here.
                  Confirm the Founding List group and double opt-in settings in MailerLite. -->
             <div class="ml-embedded" data-form="IpSPYP"></div>
             <p class="rio-signup-note">By joining, you’ll receive Rio Flows class announcements, opening updates and founding membership news. Unsubscribe anytime.</p>
@@ -313,8 +462,13 @@
 
     <section id="questions" class="section" aria-labelledby="questions-title">
       <div class="container">
-        <div class="row gy-4">
-          <div class="col-lg-5"><h2 id="questions-title">Curious? Start here.</h2></div>
+        <div class="rio-section-heading"><h2 id="questions-title"><span class="rio-accent">Curious?</span> Start here.</h2></div>
+        <div class="row g-4 gx-lg-5 rio-faq-row">
+          <div class="col-lg-5">
+            <figure class="rio-photo" data-image-slot>
+              <img src="assets/img/community-welcome.png" alt="Concept of a relaxed conversation between movement practitioners in a studio" loading="lazy" decoding="async" onerror="this.closest('[data-image-slot]').hidden=true">
+            </figure>
+          </div>
           <div class="col-lg-7">
             <details>
               <summary>What does a flow class actually involve?</summary>
@@ -326,11 +480,11 @@
             </details>
             <details>
               <summary>Do I need to own a staff, mace or other equipment?</summary>
-              <p>We provide equipment. Come ready to move.</p>
+              <p>We provide equipment for use at the gym. Select equipment will also be available to purchase for your own practice at home.</p>
             </details>
             <details>
-              <summary>Can I take a class before the gym opens?</summary>
-              <p>Yes. Intro to Staff is our first step toward the full gym program. Follow the registration link in the classes section for session details and tickets.</p>
+              <summary>Can I practice independently at the gym?</summary>
+              <p>Yes. Open-floor practice is central to Rio Flows. Classes may use part of the floor while the rest remains available for practice. Access depends on your membership and any equipment-specific skills requirements.</p>
             </details>
             <details>
               <summary>Can I teach or host a workshop with Rio Flows?</summary>
