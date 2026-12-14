@@ -3,9 +3,9 @@
 
 <!--
   File: index.html
-  Project: The Rio Flows | Functional fitness studio and programs
+  Project: The Rio Flows | Movement gym and flow arts community
   Created: 10.08.2026
-  Updated: 10.22.2026
+  Updated: 12.13.2026
   Author: Faro Digital Studio
 -->
 
@@ -20,8 +20,8 @@
     gtag('config', 'G-74NJ8V9TXS');
   </script>
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>The Rio Flows | Flow Arts &amp; Movement in Harlingen, TX</title>
-  <meta name="description" content="A modern movement gym built around flow, skill and awareness. Staff, mace, saber and shared practice. Coming to Harlingen, Texas. Target opening: January 2027.">
+  <title>The Rio Flows | Flow Arts &amp; Movement Gym in the RGV</title>
+  <meta name="description" content="A new home for flow arts in the Rio Grande Valley. Explore movement classes, join the Founding List or book a local performer.">
 
   <!-- Favicons -->
   <link href="assets/img/1.png" rel="icon">
@@ -35,9 +35,6 @@
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -53,22 +50,24 @@
   <meta name="theme-color" content="#00687a">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The Rio Flows">
-  <meta property="og:title" content="The Rio Flows | Move Different">
-  <meta property="og:description" content="Flow arts, movement and community in Harlingen and the Rio Grande Valley. Follow the journey toward a new home for flow.">
+  <meta property="og:title" content="The Rio Flows | Flow Arts &amp; Movement Gym in the RGV">
+  <meta property="og:description" content="A new home for flow arts in the Rio Grande Valley. Explore movement classes, join the Founding List or book a local performer.">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="The Rio Flows | Move Different">
-  <meta name="twitter:description" content="Flow arts, movement and community in Harlingen and the Rio Grande Valley.">
-  <!-- Before publishing: add canonical, og:url, og:image and twitter:image with the
-       confirmed production HTTPS domain. Use assets/img/3.png for the share image.
-       Add the physical address and LocalBusiness schema only when publicly announced. -->
+  <meta name="twitter:title" content="The Rio Flows | Flow Arts &amp; Movement Gym in the RGV">
+  <meta name="twitter:description" content="A new home for flow arts in the Rio Grande Valley. Explore movement classes, join the Founding List or book a local performer.">
+  <link rel="canonical" href="https://therioflows.com/">
+  <meta property="og:url" content="https://therioflows.com/">
+  <meta property="og:image" content="https://therioflows.com/assets/img/3.png">
+  <meta name="twitter:image" content="https://therioflows.com/assets/img/3.png">
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "The Rio Flows",
     "alternateName": "Rio Flows",
-    "description": "A modern movement gym built around flow, skill and awareness. Staff, mace, saber and shared practice. Coming to Harlingen, Texas. Target opening: January 2027.",
+    "url": "https://therioflows.com/",
+    "description": "A flow arts community and movement gym in development in the Rio Grande Valley, Texas.",
     "sameAs": [
         "https://www.instagram.com/therioflows/",
         "https://www.tiktok.com/@the.rio.flows",
@@ -77,191 +76,10 @@
 }
   </script>
 
-  <!-- Temporary brand bridge. Move this block to the end of main.css during the styling pass. -->
-  <style id="rio-brand-bridge">
-    :root { --accent-color:#00687a; --heading-color:#1d1f26; --default-color:#353b40;
-      --nav-color:#1d1f26; --nav-hover-color:#00687a; --nav-dropdown-hover-color:#00687a; }
-    .light-background { --background-color:#f3f7f7; }
-    .dark-background { --background-color:#1d1f26; --heading-color:#fff; --default-color:#fff; }
-    .header .logo .sitename { color:var(--accent-color); font:700 clamp(17px,2vw,24px) "Open Sans",sans-serif; white-space:nowrap; }
-    .header .logo img { width:36px; height:36px; object-fit:contain; }
-    .mobile-nav-toggle { border:0; background:transparent; padding:8px; }
-    .hero { min-height:65vh; }
-    .hero:before { display:none; }
-    .hero h1 { font-family:"Open Sans",sans-serif; font-variant-ligatures:none; letter-spacing:-.04em; font-size:clamp(42px,7vw,80px); font-weight:700; margin:0 0 20px; }
-    .hero p { max-width:660px; }
-    .hero .rio-eyebrow { font-size:14px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:16px; color:#fff; }
-    .hero img.rio-emblem { position:static; width:min(100%,320px); height:auto; object-fit:contain; margin:auto; }
-    .hero .btn-get-started { margin-top:0; }
-    .rio-button { display:inline-block; padding:12px 24px; border-radius:50px; background:var(--accent-color); color:#fff; font-weight:600; }
-    .rio-button:hover { background:#005361; color:#fff; }
-    .rio-card { height:100%; padding:28px; border:1px solid #d9e2e4; border-radius:8px; background:#fff; }
-    .rio-card h3 { font-size:22px; }
-    .rio-card p:last-child { margin-bottom:0; }
-    .rio-status { border-left:4px solid var(--accent-color); padding:8px 0 8px 20px; }
-    .skip-link { position:fixed; top:-100px; left:16px; padding:12px; background:#fff; z-index:10000; }
-    .skip-link:focus { top:12px; }
-    a:focus-visible,button:focus-visible,summary:focus-visible { outline:3px solid #00687a; outline-offset:5px; }
-    .dark-background a:focus-visible { outline-color:#fff; }
-    section[id] { scroll-margin-top:90px; }
-    details { padding:16px 0; border-bottom:1px solid #d9e2e4; }
-    summary { font-weight:600; cursor:pointer; }
-    details p { margin:12px 0 0; }
-    @media(max-width:575px) { .header .btn-getstarted { display:inline-block; margin-left:8px; padding:8px 12px; font-size:12px; } .header .logo img { width:28px; height:28px; } .hero { padding:56px 0; } .hero img.rio-emblem { max-width:180px; } }
-    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation:none!important; transition:none!important; } }
-    /* Compact additions for the content pass; consolidate with main.css later. */
-    .hero .rio-opening { font-size:15px; margin-top:20px; }
-    .hero .rio-primary { background:var(--accent-color); border-color:var(--accent-color); }
-    .rio-hero-link { color:#fff; display:inline-flex; align-items:center; gap:10px; padding:10px 0; }
-    .rio-hero-link:hover { color:#fff; text-decoration:underline; }
-    .rio-icon { display:inline-block; flex:0 0 auto; color:var(--accent-color); font-size:24px; line-height:1.2; }
-    .rio-card h3,.rio-signup-slot h3,.rio-community-tile h3,.rio-status h3 { display:flex; align-items:center; gap:12px; }
-    .rio-pillars { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:16px; list-style:none; padding:0; margin:0; }
-    .rio-pillars li { min-height:250px; padding:24px 18px; border:1px solid #d9e2e4; border-top:3px solid var(--accent-color); border-radius:12px; background:#f3f7f7; }
-    .rio-pillars h3 { display:flex; align-items:center; gap:10px; min-height:48px; font-size:17px; line-height:1.4; margin:0 0 16px; }
-    .rio-pillars p { font-size:15px; line-height:1.65; margin:0; }
-    .rio-philosophy-group + .rio-philosophy-group { margin-top:48px; }
-    .rio-section-lead { font-size:18px; margin:12px 0 28px; }
-    .rio-community-tile { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:28px 36px; margin-top:20px; border:1px solid #d9e2e4; border-radius:16px; background:#fff; }
-    .rio-community-tile h3 { font-size:22px; }
-    .rio-community-tile p { margin:0; max-width:640px; }
-    .rio-socials { display:flex; gap:12px; flex-shrink:0; }
-    .rio-socials a { display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:50%; background:#eef5f5; color:var(--accent-color); font-size:23px; }
-    .rio-socials a:hover { background:var(--accent-color); color:#fff; }
-    @media(max-width:1199px) { .rio-pillars { grid-template-columns:repeat(2,minmax(0,1fr)); } .rio-pillars li { min-height:185px; } }
-    @media(min-width:576px) and (max-width:1199px) { .rio-pillars li:last-child { grid-column:1 / -1; min-height:150px; } }
-    @media(max-width:575px) { .rio-pillars { grid-template-columns:1fr; gap:12px; } .rio-pillars li { min-height:0; padding:22px; } .rio-pillars h3 { min-height:0; margin-bottom:12px; } .rio-community-tile { align-items:flex-start; flex-direction:column; padding:24px; } }
-    .rio-founding-panel { display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:center; border:1px solid #d9e2e4; padding:36px; border-radius:16px; background:#fff; }
-    .rio-kicker { color:var(--accent-color); font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.12em; }
-    .rio-signup-slot { padding:24px; background:#f3f7f7; border-radius:12px; }
-    .rio-signup-slot h3 { font-size:22px; }
-    @media(max-width:767px) { .rio-founding-panel { grid-template-columns:1fr; gap:24px; padding:24px; } }
-    /* Scope these overrides to the supplied MailerLite form. The provider owns submission behavior. */
-    #founding-signup { min-width:0; }
-    #founding-signup #mlb2-47077555 .ml-form-embedWrapper { width:100%!important; max-width:100%!important; background:transparent!important; }
-    #founding-signup #mlb2-47077555 .ml-form-embedBody,
-    #founding-signup #mlb2-47077555 .ml-form-successBody { padding:0!important; }
-    #founding-signup #mlb2-47077555 .ml-form-embedContent { display:none; }
-    #founding-signup #mlb2-47077555 input { font-family:var(--default-font)!important; font-size:16px!important; border-radius:8px!important; padding:12px!important; }
-    #founding-signup #mlb2-47077555 .ml-form-embedSubmit button { font-family:var(--default-font)!important; background:#00687a!important; color:#fff!important; border-radius:50px!important; padding:12px 24px!important; }
-    #founding-signup #mlb2-47077555 .ml-form-embedSubmit button:hover { background:#005361!important; }
-    #founding-signup input:focus-visible { outline:3px solid #00687a; outline-offset:3px; }
-    .rio-signup-note { margin:12px 0 0; font-size:14px; line-height:1.6; }
-
-    /* Image slots: add the named PNGs to assets/img. Missing images hide until supplied.
-       These layout additions can move to main.css with the brand bridge. */
-    [data-image-slot][hidden] { display:none!important; }
-    .rio-hero-art { margin:0; }
-    .hero img.rio-emblem { display:block; width:100%; max-width:380px; max-height:400px; }
-    .rio-photo { margin:28px 0 0; }
-    .rio-photo img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:14px; }
-    #classes > .container > .row { align-items:center; }
-    .rio-status { padding:clamp(24px,4vw,48px); border-radius:0 16px 16px 0; background:#fff; }
-    .rio-status h3 { margin-bottom:20px; }
-    .rio-status p:not(.rio-kicker) { line-height:1.8; margin-bottom:28px; }
-    .rio-training { margin-top:40px; padding:clamp(24px,4vw,40px); border-radius:16px; background:#1d1f26; color:#e1e7e8; }
-    .rio-training h3 { color:#fff; font-size:24px; }
-    .rio-training .rio-icon,.rio-open-flow .rio-kicker { color:#75c5c6; }
-    .rio-training p { max-width:900px; line-height:1.75; }
-    .rio-open-flow { background:#1d1f26; }
-    .rio-open-flow h2 { font-size:clamp(30px,4vw,44px); }
-    .rio-open-flow p { line-height:1.75; }
-    .rio-open-flow .rio-photo { margin-top:0; }
-    @media(max-width:991px) { .hero img.rio-emblem { max-width:300px; max-height:300px; } }
-    @media(max-width:575px) { .hero img.rio-emblem { max-width:240px; max-height:260px; } .rio-status { padding:24px; } }
-
-    /* Aligned image rows and training-path tiles. */
-    .rio-section-heading { margin-bottom:28px; max-width:760px; }
-    .rio-section-heading h2 { margin-bottom:12px; }
-    .rio-section-heading p { margin:0; line-height:1.65; }
-    #classes .rio-class-row { align-items:stretch; }
-    .rio-class-row .rio-photo { margin:0; height:100%; }
-    .rio-class-row .rio-photo img { height:100%; min-height:320px; aspect-ratio:3/2; }
-    .rio-class-row .rio-status { height:100%; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; border-radius:14px; }
-    .rio-faq-row { align-items:start; }
-    .rio-faq-row .rio-photo { margin:0; }
-    .rio-faq-row .rio-photo img { width:100%; height:auto; aspect-ratio:auto; object-fit:contain; }
-    .rio-faq-row details:first-child { padding-top:0; }
-    .rio-faq-row summary { line-height:1.6; }
-    .rio-training { margin-top:32px; background:linear-gradient(120deg,#1d1f26 40%,#203339); border:1px solid #33454b; }
-    .rio-training-heading { display:flex; justify-content:space-between; align-items:center; gap:20px; }
-    .rio-training .rio-kicker { color:#8dd5d4; margin:0 0 12px; }
-    .rio-training h3 { font-size:clamp(25px,3vw,34px); margin:0; }
-    .rio-development { flex-shrink:0; padding:7px 12px; border:1px solid #607779; border-radius:30px; color:#c6dedf; font-size:12px; letter-spacing:.04em; }
-    .rio-training .rio-training-intro { margin:18px 0 28px; max-width:740px; }
-    .rio-path-grid { display:grid; grid-template-columns:1fr; gap:12px; }
-    .rio-path-card { padding:24px; border:1px solid #4a6369; border-radius:12px; background:rgba(255,255,255,.035); }
-    .rio-path-card h4 { display:flex; align-items:center; gap:16px; color:#fff; font-size:21px; margin:0 0 18px; }
-    .rio-path-emblem { display:grid; place-items:center; width:64px; height:64px; flex:0 0 64px; border:1px solid #6caaad; border-radius:50%; color:#a1e5e2; background:#233e44; box-shadow:0 0 0 5px rgba(117,197,198,.045); }
-    .rio-path-emblem svg { width:48px; height:48px; }
-    .rio-training .rio-path-card p { margin:0 0 22px; font-size:15px; line-height:1.65; }
-    .rio-path-label { display:flex; align-items:center; gap:8px; padding-top:16px; border-top:1px solid #42565d; color:#9ed3d4; font-size:13px; }
-    .rio-training .rio-training-note { margin:24px 0 0; color:#bfcdd1; font-size:14px; }
-    @media(max-width:991px) {
-      .rio-class-row .rio-photo img { height:auto; min-height:0; }
-      .rio-path-card { padding:20px; }
-      .rio-path-card h4 { gap:12px; font-size:18px; }
-      .rio-path-emblem { width:48px; height:48px; flex-basis:48px; }
-      .rio-path-emblem svg { width:38px; height:38px; }
-      .rio-faq-row .rio-photo { max-width:640px; }
-    }
-    @media(max-width:767px) {
-      .rio-training-heading { align-items:flex-start; flex-direction:column; gap:14px; }
-      .rio-path-grid { grid-template-columns:1fr; gap:14px; }
-      .rio-path-card h4 { font-size:21px; margin-bottom:12px; }
-      .rio-training .rio-path-card p { margin-bottom:16px; }
-      .rio-section-heading { margin-bottom:24px; }
-    }
-
-    /* Final layout refinements: footer, image sizing, expandable training paths. */
-    body.index-page { min-height:100vh; min-height:100dvh; display:flex; flex-direction:column; }
-    body.index-page > main { flex:1 0 auto; }
-    #footer.footer { margin-top:auto; padding:24px 0; border-top:1px solid #d9e2e4; background:#f3f7f7; }
-    #footer .copyright { margin-top:0; padding:0 12px; background:transparent; border:0; }
-    #footer .copyright p { margin:0; line-height:1.75; }
-    .rio-accent { color:var(--accent-color); }
-    .rio-training .rio-accent,.dark-background .rio-accent { color:#8dd5d4; }
-    .rio-path-card { display:grid; grid-template-columns:minmax(230px, .85fr) minmax(0,1.4fr); align-items:center; gap:24px; padding:20px 24px; }
-    .rio-path-card h4 { margin:0; }
-    .rio-training .rio-path-card p { margin:0; font-size:16px; }
-    .rio-training .rio-training-note { max-width:900px; line-height:1.75; }
-    .rio-training-note strong { color:#fff; }
-    @media(min-width:992px) {
-      .rio-class-row > .col-lg-6:first-child { display:flex; }
-      .rio-class-row .rio-photo { position:relative; inset:auto; flex:1; width:100%; min-height:320px; height:auto; overflow:hidden; border-radius:14px; }
-      .rio-class-row .rio-photo img { position:absolute; inset:0; width:100%; height:100%; min-height:0; aspect-ratio:auto; object-fit:cover; object-position:center 45%; }
-      .rio-class-row .rio-status { min-height:320px; }
-    }
-    @media(max-width:767px) {
-      .rio-path-card { grid-template-columns:1fr; gap:12px; padding:20px; }
-      .rio-path-card h4 { margin:0; }
-      .rio-training .rio-path-card p { margin:0; }
-    }
-
-    /* Keep the photo wrapper in normal flow so its desktop height cannot collapse. */
-    .rio-path-card { grid-template-columns:minmax(230px,.85fr) minmax(0,1.4fr) 48px; }
-    .rio-path-detail { display:block; margin-top:6px; color:#bfced2; font-size:14px; }
-    .rio-path-shield { display:block; width:40px; color:#7db6b9; justify-self:end; }
-    .rio-path-shield svg { display:block; width:100%; height:auto; }
-    @media(max-width:767px) {
-      .rio-path-card { grid-template-columns:minmax(0,1fr) 32px; }
-      .rio-path-card h4 { grid-column:1; grid-row:1; }
-      .rio-path-card > p { grid-column:1 / -1; grid-row:2; }
-      .rio-path-shield { grid-column:2; grid-row:1; width:28px; }
-    }
-  </style>
-  <!-- MailerLite Universal: account and form IDs are public embed identifiers. -->
-  <script>
-    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-    ml('account', '2708378');
-  </script>
 </head>
 
 
-<body class="index-page">
+<body class="index-page rio-site" data-page="home">
   <a href="#main" class="skip-link">Skip to content</a>
   <header id="header" class="header d-flex align-items-center sticky-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center">
@@ -271,9 +89,8 @@
       </a>
       <nav id="navmenu" class="navmenu" aria-label="Main navigation">
         <ul id="primary-navigation">
-          <li><a href="#classes">Classes</a></li>
-          <li><a href="#open-flow">Events</a></li>
-          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="classes.html">Classes</a></li>
+          <li><a href="artists.html">Book an artist</a></li>
         </ul>
         <button type="button" class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="Open navigation" aria-controls="primary-navigation" aria-expanded="false"></button>
       </nav>
@@ -283,251 +100,746 @@
 
   <main id="main" class="main">
     <section id="hero" class="hero section dark-background" aria-labelledby="hero-title">
+      <canvas id="river-weave" aria-hidden="true"></canvas>
       <div class="container">
         <div class="row align-items-center gy-5">
-          <div class="col-lg-8">
-            <p class="rio-eyebrow">A modern movement gym</p>
+          <div class="col-lg-8 rio-hero-copy">
+            <p class="rio-eyebrow">Flow arts &amp; movement gym · RGV, TX</p>
             <h1 id="hero-title">Move different.</h1>
             <p>Flow as fitness.<br>Movement as adaptation.</p>
-            <div class="d-flex flex-wrap gap-3 mt-4">
-              <a href="#founding-list" class="btn-get-started rio-primary"><i class="bi bi-people" aria-hidden="true"></i> Join</a>
-              <a href="#classes" class="rio-hero-link">Explore Classes <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <div class="rio-actions">
+              <a href="#founding-list" class="rio-button rio-primary"><i class="bi bi-people" aria-hidden="true"></i>Join</a>
+              <a href="classes.html" class="rio-button rio-outline-light">Explore classes</a>
             </div>
           </div>
           <div class="col-lg-4 text-center">
-            <!-- Existing transparent flow illustration; replace with your own photograph when ready. -->
             <figure class="rio-hero-art" data-image-slot>
-              <img class="rio-emblem" src="assets/img/hero-flow.png" width="1024" height="1024" alt="Illustration of a flowing saber movement" fetchpriority="high" onerror="this.closest('[data-image-slot]').hidden=true">
+              <img class="rio-emblem" src="assets/img/hero-flow.png" width="1254" height="1254" alt="Illustration of a flowing saber movement" fetchpriority="high" onerror="this.closest('[data-image-slot]').hidden=true">
             </figure>
           </div>
         </div>
       </div>
+      <button id="river-motion" class="rio-motion-toggle" type="button" aria-label="Pause river animation" aria-controls="river-weave" hidden>
+        <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <path class="pause-symbol" d="M5 3h3.5v14H5zm6.5 0H15v14h-3.5z"/>
+          <path class="play-symbol" d="M5 2.5 17 10 5 17.5Z"/>
+        </svg>
+      </button>
     </section>
 
-    <section id="introduction" class="about section" aria-labelledby="intro-title">
+    <section id="introduction" class="section rio-intro" aria-labelledby="intro-title">
       <div class="container">
-        <div class="row gy-4">
-          <div class="col-lg-5">
-            <h2 id="intro-title">Train <span class="rio-accent">awareness.</span><br>Move with intention.</h2>
-          </div>
-          <div class="col-lg-7 content">
-            <p>Learn how bodies and objects move through space.</p>
-            <p>Follow momentum. Find control. Turn familiar movements into new possibilities through <strong class="rio-accent">practice, curiosity</strong> and <strong class="rio-accent">play.</strong></p>
-            <p>A movement community in Harlingen, open to first-timers, lifelong practitioners and anyone ready to move different.</p>
-          </div>
+        <h2 id="intro-title">Train <span class="rio-accent">awareness.</span><br>Move with intention.</h2>
+        <div>
+          <p>We’re building a movement gym in the Rio Grande Valley around one idea: <strong>leave the floor open.</strong></p>
+          <p>Learn how bodies and objects move through space. Take a class, work on your own flow or trade ideas with the person next to you.</p>
         </div>
       </div>
     </section>
 
     <section id="classes" class="section light-background" aria-labelledby="classes-title">
       <div class="container">
-        <div class="rio-section-heading">
-          <h2 id="classes-title">Classes &amp; practice</h2>
-          <p>Build your practice with introductory classes and pop-ups around Harlingen and La Feria.</p>
-        </div>
-        <div class="row g-4 rio-class-row">
-          <div class="col-lg-6">
-            <figure class="rio-photo" data-image-slot>
-              <img src="assets/img/classes-community.png" width="1536" height="1024" alt="Concept of a shared movement studio with a staff class and independent flow practice" loading="lazy" decoding="async" onerror="this.closest('[data-image-slot]').hidden=true">
-            </figure>
-          </div>
-          <div class="col-lg-6">
-            <div class="rio-status">
-              <p class="rio-kicker">Staff Fundamentals</p>
-              <h3><i class="bi bi-calendar-event rio-icon" aria-hidden="true"></i>Intro to Staff</h3>
-              <p>Learn the foundations of staff movement: grip, control and connecting your first patterns. We provide equipment. Sign up on Eventbrite.</p>
-              <a class="rio-button" href="https://www.eventbrite.com/e/2003345723989?aff=oddtdtcreator" target="_blank" rel="noopener noreferrer" aria-label="Register for Intro to Staff on Eventbrite">Register <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
-              <!-- Future: link to a dedicated Staff Fundamentals / Intro to Staff page.
-                   Keep Eventbrite as the registration destination.
-                   Add Event schema only after dates, venue and ticket details are verified. -->
+        <div class="rio-class-grid">
+          <figure class="rio-day-art" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" focusable="false">
+              <defs>
+                <linearGradient id="eddy-water" x2=".65" y2="1">
+                  <stop stop-color="#a4dbdd"/><stop offset=".42" stop-color="#effcf4"/>
+                  <stop offset=".78" stop-color="#bdebe5"/><stop offset="1" stop-color="#83c5d0"/>
+                </linearGradient>
+                <linearGradient id="eddy-deep" x1="0" y1=".6" x2=".8" y2=".1">
+                  <stop stop-color="#14adac"/><stop offset=".33" stop-color="#005575"/>
+                  <stop offset=".58" stop-color="#008699"/><stop offset=".8" stop-color="#31dac6"/>
+                  <stop offset="1" stop-color="#c0f5e4"/>
+                </linearGradient>
+                <linearGradient id="eddy-swell" x1=".25" y1=".3" x2=".7" y2=".7">
+                  <stop stop-color="#b5fff0"/><stop offset=".22" stop-color="#2ecfb4"/>
+                  <stop offset=".54" stop-color="#00a1ac"/><stop offset=".89" stop-color="#09557e"/>
+                  <stop offset="1" stop-color="#0ca1b3"/>
+                </linearGradient>
+                <linearGradient id="eddy-silk" x2=".8" y2=".35">
+                  <stop stop-color="#f9fff0"/><stop offset=".34" stop-color="#c7f7ea"/>
+                  <stop offset=".64" stop-color="#00798a"/><stop offset="1" stop-color="#005378"/>
+                </linearGradient>
+                <radialGradient id="eddy-drop" cx=".28" cy=".2" r=".87">
+                  <stop stop-color="#fbffff"/><stop offset=".24" stop-color="#bafaf4"/>
+                  <stop offset=".57" stop-color="#43c8c4"/><stop offset=".9" stop-color="#006073"/>
+                  <stop offset="1" stop-color="#4ac3c4"/>
+                </radialGradient>
+                <path id="eddy-ribbon" d="M-110 234C57 699 353 575 495 413 689 193 400 11 256 187 101 379 359 513 427 346 511 139 749 419 866 44"/>
+                <g id="eddy-fold">
+                  <use href="#eddy-ribbon"/><use href="#eddy-ribbon" transform="rotate(1.5 398 306)"/>
+                  <use href="#eddy-ribbon" transform="rotate(3 398 306)"/><use href="#eddy-ribbon" transform="rotate(4.5 398 306)"/>
+                </g>
+                <g id="eddy-stream">
+                  <use href="#eddy-fold"/><use href="#eddy-fold" transform="rotate(6 398 306)"/>
+                  <use href="#eddy-fold" transform="rotate(12 398 306)"/><use href="#eddy-fold" transform="rotate(18 398 306)"/>
+                  <use href="#eddy-fold" transform="rotate(24 398 306)"/>
+                </g>
+                <g id="eddy-pearl">
+                  <circle r="32" fill="#eeffff" fill-opacity=".24" stroke="#f5ffff" stroke-width=".9"/>
+                  <circle r="23" fill="url(#eddy-drop)" stroke="#defffa" stroke-width="1.8"/>
+                  <path d="M-17-8Q-10-21 4-18" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"/>
+                </g>
+              </defs>
+
+              <rect width="800" height="600" fill="url(#eddy-water)"/>
+              <g fill="none">
+                <use href="#eddy-stream" transform="rotate(-50 398 306)" stroke="#218c9d" stroke-width="1" opacity=".24"/>
+                <use href="#eddy-stream" transform="rotate(68 398 306)" stroke="#fff" opacity=".69"/>
+                <use href="#eddy-stream" transform="rotate(15 398 306)" stroke="url(#eddy-silk)" stroke-width="7" opacity=".25"/>
+                <use href="#eddy-stream" transform="rotate(-14 398 306)" stroke="url(#eddy-deep)" stroke-width="7" opacity=".74"/>
+                <use href="#eddy-stream" transform="rotate(-14 398 306)" stroke="#c5ffef" stroke-width=".85" opacity=".38"/>
+                <use href="#eddy-fold" transform="rotate(-16.5 398 306)" stroke="url(#eddy-swell)" stroke-width="3"/>
+                <use href="#eddy-stream" transform="rotate(16 398 306)" stroke="#005d69" stroke-width=".78" opacity=".58"/>
+                <use href="#eddy-stream" transform="rotate(40 398 306)" stroke="#fff" stroke-width="1.25" opacity=".61"/>
+                <use href="#eddy-ribbon" transform="rotate(-14 398 306)" stroke="#005977" stroke-width="2.4"/>
+                <use href="#eddy-ribbon" transform="rotate(17 398 306)" stroke="#fff" stroke-width="3"/>
+                <use href="#eddy-ribbon" transform="rotate(37 398 306)" stroke="#008985" stroke-width="2"/>
+                <use href="#eddy-ribbon" transform="rotate(-33 398 306)" stroke="#016f7d" stroke-width="1.4" stroke-dasharray="1 6" stroke-linecap="round"/>
+              </g>
+              <use href="#eddy-pearl" transform="rotate(-14 398 306) translate(256 187) scale(1.25)"/>
+              <use href="#eddy-pearl" transform="rotate(17 398 306) translate(495 413) scale(.8)"/>
+              <use href="#eddy-pearl" transform="rotate(37 398 306) translate(427 346) scale(.42)"/>
+            </svg>
+          </figure>
+          <div class="rio-class-info">
+            <p class="rio-kicker">Classes &amp; practice</p>
+            <h2 id="classes-title">Where do you<br><span class="rio-accent">want to start?</span></h2>
+            <p>Try a foundations class, explore an artist’s style in a workshop or follow a training path of your own.</p>
+            <div class="rio-actions">
+              <a class="rio-button" href="classes.html">Explore classes</a>
+              <a class="rio-button rio-outline" href="classes.html#teach">Teach with us</a>
             </div>
           </div>
         </div>
+        <div class="rio-seals" id="training-paths" role="group" aria-labelledby="training-title">
+          <div class="rio-seals-intro">
+            <h3 id="training-title">Training paths <span>&amp; badges</span></h3>
+            <p>Every path has a signature challenge. Earn the badge by showing the skill in motion.</p>
+          </div>
 
-        <div class="rio-training" aria-labelledby="training-title">
-          <div class="rio-training-heading">
-            <div>
-              <p class="rio-kicker">Training paths &amp; badges</p>
-              <h3 id="training-title">Build your skills.<br><span class="rio-accent">Track your progress.</span></h3>
-            </div>
+          <!-- A common engraved rim frames four different movement traces. -->
+          <svg width="0" height="0" aria-hidden="true" focusable="false" class="rio-seal-defs">
+            <defs>
+              <g id="rio-seal-rim">
+                <circle r="75" stroke-opacity=".35" stroke-width=".9"/>
+                <circle r="71" stroke-width="3" stroke-dasharray=".85 3.797" stroke-opacity=".55"/>
+                <circle r="66" stroke-opacity=".4" stroke-width=".8"/>
+                <path d="M-46-54A71 71 0 0 1-16-69M46 54A71 71 0 0 1 16 69" stroke-width="2.6"/>
+                <path d="M-4-71 0-76 4-71 0-66ZM-4 71 0 76 4 71 0 66Z" fill="currentColor" stroke="none"/>
+                <circle cx="-71" r="2.3" fill="currentColor" stroke="none"/>
+                <circle cx="71" r="2.3" fill="currentColor" stroke="none"/>
+              </g>
+              <path id="rio-seal-braid" d="M0 0C33-43 56-36 56-8S32 40 0 0-56-20-56 8-33 43 0 0Z"/>
+              <path id="rio-seal-helix" d="M-17-53C38-37 35-15 0 0S-38 37 17 53"/>
+              <path id="rio-seal-ray" d="M0-57C-1-30 10-22 36-24C12-14 5-7 0 0C-11-15-16-31 0-57Z"/>
+              <g id="rio-seal-ray-fan">
+                <use href="#rio-seal-ray" transform="rotate(-15)" opacity=".32"/>
+                <use href="#rio-seal-ray" transform="rotate(-10)" opacity=".48"/>
+                <use href="#rio-seal-ray" transform="rotate(-5)" opacity=".66"/>
+                <use href="#rio-seal-ray" stroke-width="1.6"/>
+              </g>
+            </defs>
+          </svg>
+
+          <div class="rio-seals-grid">
+            <article class="rio-seal rio-seal-staff">
+              <svg viewBox="-80 -80 160 160" class="rio-seal-art" aria-hidden="true" focusable="false">
+                <use href="#rio-seal-rim"/>
+                <g class="rio-seal-trace" transform="rotate(-22)">
+                  <use href="#rio-seal-braid" transform="rotate(-20)" opacity=".3"/>
+                  <use href="#rio-seal-braid" transform="rotate(-16)" opacity=".4"/>
+                  <use href="#rio-seal-braid" transform="rotate(-12)" opacity=".52"/>
+                  <use href="#rio-seal-braid" transform="rotate(-8)" opacity=".64"/>
+                  <use href="#rio-seal-braid" transform="rotate(-4)" opacity=".78"/>
+                  <use href="#rio-seal-braid" stroke-width="2"/>
+                  <use href="#rio-seal-braid" transform="rotate(4)" opacity=".78"/>
+                  <use href="#rio-seal-braid" transform="rotate(8)" opacity=".64"/>
+                  <use href="#rio-seal-braid" transform="rotate(12)" opacity=".52"/>
+                  <use href="#rio-seal-braid" transform="rotate(16)" opacity=".4"/>
+                  <use href="#rio-seal-braid" transform="rotate(20)" opacity=".3"/>
+                  <circle cx="56" cy="-8" r="3.1" fill="#fff"/>
+                  <circle cx="-56" cy="8" r="3.1" fill="#fff"/>
+                </g>
+              </svg>
+              <div class="rio-seal-label">
+                <p>Staff Fundamentals</p>
+                <h4>Staff Master</h4>
+              </div>
+              <p class="rio-seal-skill">A change of tempo. A sudden reversal. One unbroken sequence, in your own style.</p>
+              <a href="#classes-interest" data-discipline="Staff">Staff updates</a>
+            </article>
+
+            <article class="rio-seal rio-seal-mace">
+              <svg viewBox="-80 -80 160 160" class="rio-seal-art" aria-hidden="true" focusable="false">
+                <use href="#rio-seal-rim"/>
+                <g class="rio-seal-trace" transform="rotate(-33)">
+                  <circle r="44" stroke-width=".9" stroke-dasharray="1 3" opacity=".55"/>
+                  <ellipse rx="57" ry="21" stroke-width="1.8"/>
+                  <ellipse rx="54" ry="22" transform="rotate(7)" opacity=".86"/>
+                  <ellipse rx="51" ry="23" transform="rotate(15)" opacity=".78"/>
+                  <ellipse rx="48" ry="24" transform="rotate(24)" opacity=".7"/>
+                  <ellipse rx="45" ry="25" transform="rotate(34)" opacity=".62"/>
+                  <ellipse rx="42" ry="26" transform="rotate(45)" opacity=".54"/>
+                  <ellipse rx="39" ry="27" transform="rotate(57)" opacity=".46"/>
+                  <ellipse rx="36" ry="28" transform="rotate(70)" opacity=".38"/>
+                  <ellipse rx="33" ry="29" transform="rotate(84)" opacity=".3"/>
+                  <circle cx="-38" cy="-16" r="13" stroke-width="1.5" fill="#20272d"/>
+                  <circle cx="-38" cy="-16" r="9.5" fill="currentColor" stroke="none"/>
+                  <circle cx="57" r="3" fill="#fff"/>
+                </g>
+              </svg>
+              <div class="rio-seal-label">
+                <p>Steel Mace Flow</p>
+                <h4>Mace Wielder</h4>
+              </div>
+              <p class="rio-seal-skill">Find the same steady rhythm on both sides, even as the center of balance shifts.</p>
+              <a href="#classes-interest" data-discipline="Mace">Mace updates</a>
+            </article>
+
+            <article class="rio-seal rio-seal-pole">
+              <svg viewBox="-80 -80 160 160" class="rio-seal-art" aria-hidden="true" focusable="false">
+                <use href="#rio-seal-rim"/>
+                <g class="rio-seal-trace">
+                  <path d="M0-58V58" stroke-dasharray="1 4" opacity=".65"/>
+                  <use href="#rio-seal-helix" transform="rotate(-30)" opacity=".34"/>
+                  <use href="#rio-seal-helix" transform="rotate(-24)" opacity=".48"/>
+                  <use href="#rio-seal-helix" transform="rotate(-18)" opacity=".61"/>
+                  <use href="#rio-seal-helix" transform="rotate(-12)" opacity=".74"/>
+                  <use href="#rio-seal-helix" transform="rotate(-6)" opacity=".87"/>
+                  <use href="#rio-seal-helix" stroke-width="1.9"/>
+                  <use href="#rio-seal-helix" transform="rotate(6)" opacity=".87"/>
+                  <use href="#rio-seal-helix" transform="rotate(12)" opacity=".74"/>
+                  <use href="#rio-seal-helix" transform="rotate(18)" opacity=".61"/>
+                  <use href="#rio-seal-helix" transform="rotate(24)" opacity=".48"/>
+                  <use href="#rio-seal-helix" transform="rotate(30)" opacity=".34"/>
+                  <circle cx="-17" cy="-53" r="3" fill="#fff"/>
+                  <circle cx="17" cy="53" r="3" fill="#fff"/>
+                </g>
+              </svg>
+              <div class="rio-seal-label">
+                <p>Pole Foundations</p>
+                <h4>Aeronaut</h4>
+              </div>
+              <p class="rio-seal-skill">Leave the floor and return to it. Make the landing as deliberate as the lift.</p>
+              <a href="#classes-interest" data-discipline="Pole">Pole updates</a>
+            </article>
+
+            <article class="rio-seal rio-seal-saber">
+              <svg viewBox="-80 -80 160 160" class="rio-seal-art" aria-hidden="true" focusable="false">
+                <use href="#rio-seal-rim"/>
+                <g class="rio-seal-trace">
+                  <use href="#rio-seal-ray-fan"/>
+                  <use href="#rio-seal-ray-fan" transform="rotate(72)"/>
+                  <use href="#rio-seal-ray-fan" transform="rotate(144)"/>
+                  <use href="#rio-seal-ray-fan" transform="rotate(216)"/>
+                  <use href="#rio-seal-ray-fan" transform="rotate(288)"/>
+                  <circle r="5" fill="#fff"/>
+                </g>
+              </svg>
+              <div class="rio-seal-label">
+                <p>Saber Forms</p>
+                <h4>Jedi Knight</h4>
+              </div>
+              <p class="rio-seal-skill">Start with a set phrase. Finish with a solo that makes the music visible.</p>
+              <a href="#classes-interest" data-discipline="Saber">Saber updates</a>
+            </article>
           </div>
-          <p class="rio-training-intro">Build your foundations, connect your skills and work toward badges that recognize what you can do.</p>
-          <div class="rio-path-grid">
-            <article class="rio-path-card">
-              <h4><span class="rio-path-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m18 48 28-32"/><path d="m29 35 6-7" stroke-width="5"/></svg></span>Staff Master</h4>
-              <p>Build fluid rotations, transitions and open-palm control.<span class="rio-path-detail">Bring it together in a sequence that shows command beyond the grip.</span></p>
-            <span class="rio-path-shield" aria-hidden="true"><svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 3 35 9v13c0 10-9 17-15 21C14 39 5 32 5 22V9Z"/><path d="m13 23 5 5 10-12"/></svg></span>
-            </article>
-            <article class="rio-path-card">
-              <h4><span class="rio-path-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m20 49 19-26"/><circle cx="43" cy="18" r="9"/></svg></span>Mace Wielder</h4>
-              <p>Develop strength, balance and control with an offset load.<span class="rio-path-detail">Connect deliberate swings into smooth, controlled movement.</span></p>
-            <span class="rio-path-shield" aria-hidden="true"><svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 3 35 9v13c0 10-9 17-15 21C14 39 5 32 5 22V9Z"/><path d="m13 23 5 5 10-12"/></svg></span>
-            </article>
-            <article class="rio-path-card">
-              <h4><span class="rio-path-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M35 9v46M26 55h18"/><circle cx="25" cy="22" r="4"/><path d="m25 28 8-4m-8 4-2 12 12 7m-12-7-9 9"/></svg></span>Aeronaut</h4>
-              <p>Build grip, body control and equipment-specific technique, starting with pole.<span class="rio-path-detail">Work toward Rio Flows clearance for independent practice on each apparatus.</span></p>
-            <span class="rio-path-shield" aria-hidden="true"><svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 3 35 9v13c0 10-9 17-15 21C14 39 5 32 5 22V9Z"/><path d="m13 23 5 5 10-12"/></svg></span>
-            </article>
-            <article class="rio-path-card">
-              <h4><span class="rio-path-emblem" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 12v29" stroke-width="4"/><path d="M27 42h10M29 45v9h6v-9"/></svg></span>Jedi Knight</h4>
-              <p>Explore saber forms through footwork, precision and flow.<span class="rio-path-detail">Connect technique and expression into a style of your own.</span></p>
-            <span class="rio-path-shield" aria-hidden="true"><svg viewBox="0 0 40 46" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 3 35 9v13c0 10-9 17-15 21C14 39 5 32 5 22V9Z"/><path d="m13 23 5 5 10-12"/></svg></span>
-            </article>
-          </div>
-          <p class="rio-training-note"><strong>Skills unlock access.</strong> Independent use of designated equipment, including poles, will require its specific skills sign-off.<br>A badge in one discipline won’t qualify you for another.</p>
+          <p class="rio-seals-note"><strong>Equipment access.</strong> Independent use of poles and other designated equipment will require a separate skills check for each apparatus.</p>
         </div>
-
       </div>
     </section>
 
     <section id="open-flow" class="section dark-background rio-open-flow" aria-labelledby="open-flow-title">
-      <div class="container">
-        <div class="row align-items-center gy-4 gx-lg-5">
-          <div class="col-lg-5">
-            <p class="rio-kicker">Shared space. Individual expression.</p>
-            <h2 id="open-flow-title">Open floor.<br><span class="rio-accent">Endless possibilities.</span></h2>
-            <p class="rio-section-lead">Bring your flow. Find your people.</p>
-            <p>Open Flow is our weekly community gathering: local music, shared movement and room to connect. Make a night of it.</p>
-            <p>Planned for weekend evenings, with entry included in select memberships.</p>
-            <a class="rio-button" href="#founding-list">Get Event Updates <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-          </div>
-          <div class="col-lg-7">
-            <figure class="rio-photo" data-image-slot>
-              <img src="assets/img/open-flow-night.png" width="1536" height="1024" alt="Concept of an evening community flow session in a softly lit open studio" loading="lazy" decoding="async" onerror="this.closest('[data-image-slot]').hidden=true">
-            </figure>
-          </div>
+      <div class="container rio-night">
+        <div>
+          <p class="rio-kicker">Open Flow nights</p>
+          <h2 id="open-flow-title">Open floor.<br><span class="rio-accent">Endless possibilities.</span></h2>
+          <p>Bring your flow. Find your people.</p>
+          <p>Weekend nights with local music and room to move. Bring a friend, trade ideas or come watch the circle take shape.</p>
+          <a class="rio-button" href="#open-flow-updates"><i class="bi bi-calendar-event" aria-hidden="true"></i>Get Open Flow dates</a>
+        </div>
+        <div class="rio-night-stage">
+          <figure class="rio-constellation" aria-hidden="true">
+            <svg viewBox="0 0 720 448" fill="none" focusable="false">
+              <defs>
+                <linearGradient id="rf-moon" x1=".08" y1=".18" x2=".88" y2=".9">
+                  <stop stop-color="#d7fff2"/><stop offset=".18" stop-color="#76e2df"/>
+                  <stop offset=".44" stop-color="#227d88"/><stop offset=".81" stop-color="#236482" stop-opacity=".22"/>
+                  <stop offset="1" stop-color="#17324f" stop-opacity=".02"/>
+                </linearGradient>
+                <linearGradient id="rf-sheen" x1=".27" y1="0" x2=".65" y2=".9">
+                  <stop stop-color="#b6ffec"/><stop offset="1" stop-color="#49bec0" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="rf-aqua">
+                  <stop stop-color="#1e95bb"/><stop offset=".19" stop-color="#69fff0"/><stop offset=".44" stop-color="#3ebad6"/>
+                  <stop offset=".63" stop-color="#65fff1"/><stop offset=".82" stop-color="#31babc"/><stop offset="1" stop-color="#c8ffdf"/>
+                </linearGradient>
+                <linearGradient id="rf-amber">
+                  <stop stop-color="#f5b8ad"/><stop offset=".19" stop-color="#ffce87"/>
+                  <stop offset=".5" stop-color="#d896b6"/><stop offset=".72" stop-color="#c58feb"/><stop offset="1" stop-color="#9380dc"/>
+                </linearGradient>
+                <linearGradient id="rf-foam">
+                  <stop stop-color="#4ce8cf"/><stop offset=".23" stop-color="#78f5ed"/><stop offset=".45" stop-color="#b3fff3"/>
+                  <stop offset=".72" stop-color="#75a5f3"/><stop offset="1" stop-color="#c9bfff"/>
+                </linearGradient>
+                <radialGradient id="rf-light" cx=".5" cy=".5" r=".5" fx=".5" fy=".5">
+                  <stop stop-color="#b6fff9"/><stop offset=".24" stop-color="#35f7f4" stop-opacity=".7"/>
+                  <stop offset=".57" stop-color="#35f7f4" stop-opacity=".23"/><stop offset="1" stop-color="#35f7f4" stop-opacity="0"/>
+                </radialGradient>
+                <radialGradient id="rf-flare" cx=".5" cy=".5" r=".5" fx=".5" fy=".5">
+                  <stop stop-color="#fff4a8"/><stop offset=".24" stop-color="#ffb36a" stop-opacity=".8"/>
+                  <stop offset=".57" stop-color="#ff9e57" stop-opacity=".27"/><stop offset="1" stop-color="#ff9e57" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="rf-ripple">
+                  <stop stop-color="#439dcd" stop-opacity="0"/><stop offset=".28" stop-color="#37969c" stop-opacity=".7"/>
+                  <stop offset=".5" stop-color="#8be8dd"/><stop offset=".72" stop-color="#609fd5" stop-opacity=".7"/>
+                  <stop offset="1" stop-color="#9b82ef" stop-opacity="0"/>
+                </linearGradient>
+                <path id="rf-star" d="M-7 0Q-.5-.5 0-9Q.5-.5 7 0Q.5.5 0 9Q-.5.5-7 0Z"/>
+                <path id="rf-swing" d="M98 247C45 158 268 222 347 269S618 283 605 157 395 96 335 154 154 341 98 247Z"/>
+                <path id="rf-eddy" d="M198 108C260 51 330 204 366 235S519 347 575 261 425 175 365 220 253 339 185 290 136 165 198 108Z"/>
+                <path id="rf-rise" d="M613 105C674 183 576 268 455 254S90 161 75 233C59 307 217 317 340 221S552 27 613 105Z"/>
+                <g id="rf-orbits">
+                  <use href="#rf-swing" stroke="url(#rf-aqua)"/>
+                  <use href="#rf-eddy" stroke="url(#rf-amber)" opacity=".83"/>
+                  <use href="#rf-rise" stroke="url(#rf-foam)"/>
+                </g>
+                <g id="rf-plume" stroke-width="1.05">
+                  <use href="#rf-orbits" transform="rotate(-1 360 207)" opacity=".65"/>
+                  <use href="#rf-orbits" transform="rotate(-2 360 207)" opacity=".55"/>
+                  <use href="#rf-orbits" transform="rotate(-3 360 207)" opacity=".48"/>
+                  <use href="#rf-orbits" transform="rotate(-4 360 207)" opacity=".41"/>
+                  <use href="#rf-orbits" transform="rotate(-5 360 207)" opacity=".34"/>
+                  <use href="#rf-orbits" transform="rotate(-6 360 207)" opacity=".28"/>
+                  <use href="#rf-orbits" transform="rotate(-7 360 207)" opacity=".2"/>
+                  <use href="#rf-orbits" transform="rotate(-8 360 207)" opacity=".12"/>
+                </g>
+                <path id="rf-floor" d="M21 339C156 337 250 343 381 339S627 344 699 339M153 343Q207 342 242 344T338 343 404 344 477 343 615 344M183 349Q231 347 263 350L304 349Q350 352 392 348T530 350M236 355Q267 353 306 356M316 355Q335 356 351 355T442 355 505 355"/>
+              </defs>
+              <g stroke="#83d4d4" stroke-width=".9" opacity=".4">
+                <circle cx="351" cy="194" r="163" stroke-dasharray="1 7"/>
+                <circle cx="351" cy="194" r="131" stroke-dasharray="97 27 33 76 57 167"/>
+              </g>
+              <g fill="#c1fafa">
+                <use href="#rf-star" x="133" y="131"/><use href="#rf-star" x="470" y="57" opacity=".68"/>
+                <use href="#rf-star" x="626" y="254"/><use href="#rf-star" x="264" y="277"/>
+                <path stroke="#91fafa" stroke-width="2.8" stroke-linecap="round" opacity=".75" d="M159 158h.01M67 269h.01M322 62h.01M469 110h.01M242 87h.01M524 278h.01M571 289h.01M601 69h.01M440 313h.01M344 318h.01M640 139h.01M248 252h.01M78 191h.01M230 182h.01M488 204h.01M141 298h.01M267 299h.01M662 202h.01M487 80h.01"/>
+              </g>
+              <use href="#rf-plume" opacity=".63"/>
+              <use href="#rf-plume" transform="translate(0 22) scale(1 .92)" opacity=".3"/>
+              <circle cx="351" cy="194" r="107" fill="#132f40" opacity=".8"/>
+              <circle cx="351" cy="194" r="107" fill="url(#rf-moon)" stroke="url(#rf-sheen)" stroke-width="1.4"/>
+              <path d="M250 161A107 107 0 0 1 448 148A115 115 0 0 0 250 161" fill="#edffe4" opacity=".6"/>
+              <g stroke="url(#rf-sheen)" stroke-width="1">
+                <circle cx="351" cy="194" r="112" opacity=".5"/><circle cx="351" cy="194" r="118" opacity=".34"/>
+              </g>
+              <use href="#rf-orbits" stroke-width="8" opacity=".07"/>
+              <use href="#rf-orbits" stroke-width="3.5" opacity=".23"/>
+              <use href="#rf-orbits" stroke-width="1.55"/>
+              <use href="#rf-orbits" transform="rotate(1 360 207)" opacity=".53"/>
+              <use href="#rf-orbits" transform="rotate(2 360 207)" opacity=".29"/>
+              <use href="#rf-orbits" transform="rotate(3 360 207)" opacity=".18"/>
+              <g class="rio-flares">
+                <g data-track="rf-swing" transform="translate(98 247)"><circle r="24" fill="url(#rf-light)"/><circle r="4.1" fill="white"/></g>
+                <g data-track="rf-eddy" transform="translate(198 108)"><circle r="22" fill="url(#rf-flare)"/><circle r="3.9" fill="white"/></g>
+                <g data-track="rf-rise" transform="translate(613 105)"><circle r="23" fill="url(#rf-light)"/><circle r="4" fill="white"/></g>
+              </g>
+              <g class="rio-reflection" stroke="url(#rf-ripple)" stroke-linecap="round">
+                <use href="#rf-floor" stroke-width="1.5" opacity=".45"/>
+                <use href="#rf-floor" transform="translate(98 23) scale(.69 1)" opacity=".28"/>
+                <use href="#rf-floor" transform="translate(539 59) scale(-.54 .96)" stroke-width="1.8" opacity=".18"/>
+                <use href="#rf-floor" transform="translate(213 87) scale(.37 .94)" stroke-width="1.4" opacity=".11"/>
+              </g>
+            </svg>
+          </figure>
+          <button class="rio-motion-toggle rio-night-toggle" aria-label="Pause background motion" type="button" hidden>
+            <i class="bi bi-pause-fill pause-symbol" aria-hidden="true"></i>
+            <i class="bi bi-play-fill play-symbol" aria-hidden="true"></i>
+          </button>
         </div>
       </div>
     </section>
+
+    <aside class="rio-book-strip" aria-label="Performances for your event">
+      <div class="container">
+        <svg viewBox="0 0 110 110" fill="none" aria-hidden="true" focusable="false">
+          <defs>
+            <path id="echo-set" d="M11 58C6 9 78 19 75 54S23 97 31 53 102 31 98 61 79 92 68 94"/>
+            <g id="three-sets"><use href="#echo-set"/><use href="#echo-set" transform="rotate(7 55 55)"/><use href="#echo-set" transform="rotate(14 55 55)"/></g>
+          </defs>
+          <g stroke="#087989" stroke-width="1.1">
+            <use href="#three-sets" transform="rotate(-41 55 55)" opacity=".24"/><use href="#three-sets" transform="rotate(-20 55 55)" opacity=".54"/>
+            <use href="#three-sets" opacity=".94"/><use href="#three-sets" transform="rotate(21 55 55)" opacity=".46"/>
+            <use href="#three-sets" transform="rotate(42 55 55)" opacity=".2"/>
+          </g>
+          <circle cx="55" cy="55" r="4.5" fill="#036073"/>
+        </svg>
+        <div>
+          <h2>Hosting an event?</h2>
+          <p>Meet local performers, plan your sets and request a quote.</p>
+        </div>
+        <a href="artists.html" class="rio-button"><i class="bi bi-stars" aria-hidden="true"></i>Book an artist</a>
+      </div>
+    </aside>
 
     <section id="philosophy" class="section" aria-labelledby="tenets-title">
-      <div class="container">
-        <div class="rio-philosophy-group">
-          <h2 id="tenets-title">The Tenets of Flow</h2>
-          <p class="rio-section-lead">Ground your practice. Give movement purpose.</p>
-          <ul class="rio-pillars">
-          <li><h3><i class="bi bi-eye rio-icon" aria-hidden="true"></i><span>Presence</span></h3><p>Attend to the moment. Notice your body and the space.</p></li>
-          <li><h3><i class="bi bi-bullseye rio-icon" aria-hidden="true"></i><span>Resolve</span></h3><p>Return to the practice. Give each movement your full attention.</p></li>
-          <li><h3><i class="bi bi-compass rio-icon" aria-hidden="true"></i><span>Discovery</span></h3><p>Follow your curiosity. Experiment beyond the patterns you already know.</p></li>
-          <li><h3><i class="bi bi-brush rio-icon" aria-hidden="true"></i><span>Artistry</span></h3><p>Make technique your own. Give your movement a distinct voice.</p></li>
-          <li><h3><i class="bi bi-people rio-icon" aria-hidden="true"></i><span>Reciprocity</span></h3><p>Exchange what you learn. Help the people around you grow.</p></li>
+      <div class="container rio-studies">
+        <div>
+          <h2 id="tenets-title">The Tenets of <span class="rio-accent">Flow</span></h2>
+          <ul class="rio-studies-row">
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <g class="study-echo">
+                  <path d="M8 46Q72 -19 136 46Q72 111 8 46ZM8 46Q72 -8 136 46Q72 100 8 46ZM8 46Q72 3 136 46Q72 89 8 46ZM8 46Q72 16 136 46Q72 76 8 46Z"/>
+                  <circle cx="72" cy="46" r="38"/><circle cx="72" cy="46" r="35"/>
+                  <circle cx="72" cy="46" r="25"/><circle cx="72" cy="46" r="21"/>
+                  <circle cx="72" cy="46" r="17"/><circle cx="72" cy="46" r="12"/>
+                </g>
+                <path class="study-ink" pathLength="100" d="M8 46Q72 -14 136 46Q72 106 8 46Z"/>
+                <circle class="study-point" cx="72" cy="46" r="4.2"/>
+              </svg>
+              <h3>Presence</h3>
+              <p>Feel the floor under your feet before the first step.</p>
+            </li>
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <defs><path pathLength="100" id="study-return" d="M7 70C42 70 63 7 42 14S3 82 36 78 92 6 71 14 32 82 65 78 121 6 100 14 61 82 94 78Q115 75 137 22"/></defs>
+                <g class="study-echo">
+                  <use href="#study-return" x="-6" y="-3"/><use href="#study-return" x="-3" y="-1.5"/>
+                  <use href="#study-return" x="3" y="1.5"/><use href="#study-return" x="6" y="3"/>
+                  <use href="#study-return" transform="translate(0 17) scale(1 .63)"/>
+                </g>
+                <use class="study-ink" href="#study-return"/>
+                <circle class="study-point" cx="137" cy="22" r="3.4"/>
+              </svg>
+              <h3>Resolve</h3>
+              <p>Come back to the same move. Notice what gets easier.</p>
+            </li>
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <defs><path pathLength="100" id="study-spiral" d="M68 44C68 37 81 38 81 48S62 64 53 52 55 19 79 24 109 61 87 74 23 74 28 40 78 -1 109 19Q124 29 132 51"/></defs>
+                <g class="study-echo">
+                  <use href="#study-spiral" transform="translate(10 6) scale(.85) rotate(-16 68 44)"/>
+                  <use href="#study-spiral" transform="translate(5 3) scale(.925) rotate(-8 68 44)"/>
+                  <use href="#study-spiral" transform="translate(-3 -2) scale(1.05) rotate(8 68 44)"/>
+                  <use href="#study-spiral" transform="translate(-6 -4) scale(1.10) rotate(16 68 44)"/>
+                  <use href="#study-spiral" transform="translate(-9 -6) scale(1.15) rotate(24 68 44)"/>
+                </g>
+                <use class="study-ink" href="#study-spiral"/>
+                <circle class="study-point" cx="132" cy="51" r="3.4"/>
+              </svg>
+              <h3>Discovery</h3>
+              <p>Try the other side. See where it takes you.</p>
+            </li>
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <defs>
+                  <path pathLength="100" id="study-petal" d="M72 46C11 -7 11 99 72 46S133 99 72 46Z"/>
+                  <g id="study-flower"><use href="#study-petal"/><use href="#study-petal" transform="rotate(60 72 46)"/><use href="#study-petal" transform="rotate(120 72 46)"/></g>
+                </defs>
+                <g transform="translate(-18 7.36) scale(1.25 .84)">
+                  <g class="study-echo">
+                    <use href="#study-flower" transform="rotate(-16 72 46)"/><use href="#study-flower" transform="rotate(-8 72 46)"/>
+                    <use href="#study-flower" transform="rotate(8 72 46)"/><use href="#study-flower" transform="rotate(16 72 46)"/>
+                  </g>
+                  <use class="study-ink" href="#study-flower"/>
+                </g>
+                <circle class="study-point" cx="72" cy="46" r="3.4"/>
+              </svg>
+              <h3>Artistry</h3>
+              <p>Give a familiar pattern your own timing and style.</p>
+            </li>
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <g class="study-echo">
+                  <path d="M72 46C10 -41 -14 133 72 46S158 133 72 46ZM72 46C20 -54 -10 146 72 46S154 146 72 46ZM72 46C9 -24 -13 116 72 46S157 116 72 46Z"/>
+                  <path d="M72 46C2 -8 -10 100 72 46S154 100 72 46ZM72 46C-6 12 -4 80 72 46S148 80 72 46Z"/>
+                </g>
+                <path class="study-ink" pathLength="100" d="M72 46C-8 -34 -8 126 72 46S152 126 72 46Z"/>
+                <circle class="study-point" cx="12" cy="46" r="3.4"/><circle class="study-point" cx="132" cy="46" r="3.4"/>
+              </svg>
+              <h3>Reciprocity</h3>
+              <p>Learn a move from someone. Share one in return.</p>
+            </li>
           </ul>
         </div>
-        <div class="rio-philosophy-group" aria-labelledby="instinct-title">
-          <h2 id="instinct-title">Instinct, awakened.</h2>
-          <p class="rio-section-lead">Tune into your body. Bring possibility into motion.</p>
-          <ul class="rio-pillars">
-          <li><h3><i class="bi bi-person rio-icon" aria-hidden="true"></i><span>Physical Intuition</span></h3><p>Sense your position. Refine balance and trust your physical feedback.</p></li>
-          <li><h3><i class="bi bi-compass rio-icon" aria-hidden="true"></i><span>Spatial Intelligence</span></h3><p>Read the space. Track trajectories and anticipate where movement leads.</p></li>
-          <li><h3><i class="bi bi-bullseye rio-icon" aria-hidden="true"></i><span>Dynamic Control</span></h3><p>Direct your momentum. Develop precision without losing freedom of movement.</p></li>
-          <li><h3><i class="bi bi-shuffle rio-icon" aria-hidden="true"></i><span>Fluid Adaptability</span></h3><p>Respond to change. Recover, improvise and find another way through.</p></li>
-          <li><h3><i class="bi bi-stars rio-icon" aria-hidden="true"></i><span>Creative Instinct</span></h3><p>Discover new possibilities. Combine timing, patterns and personal style.</p></li>
+        <div>
+          <h2 id="instinct-title">What flow <span class="rio-accent">builds</span></h2>
+          <ul class="rio-studies-row">
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <g class="study-echo">
+                  <path d="M72 6V86M10 46H134" stroke-dasharray="2 4"/>
+                  <path d="M13 32Q72 101 131 32M13 26Q72 97 131 26M13 20Q72 94 131 20M13 14Q72 91 131 14M13 8Q72 88 131 8"/>
+                  <circle cx="72" cy="46" r="12"/><circle cx="72" cy="46" r="17"/>
+                </g>
+                <path class="study-ink" pathLength="100" d="M13 38Q72 106 131 38"/>
+                <circle class="study-point" cx="72" cy="46" r="5"/>
+              </svg>
+              <h3>Balance</h3>
+              <p>Shift your weight and find your center mid-turn.</p>
+            </li>
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <g class="study-echo">
+                  <circle cx="72" cy="46" r="36"/><circle cx="72" cy="46" r="32"/>
+                  <ellipse cx="72" cy="46" rx="58" ry="16"/>
+                  <ellipse cx="72" cy="46" rx="58" ry="16" transform="rotate(-30 72 46)"/>
+                  <ellipse cx="72" cy="46" rx="58" ry="16" transform="rotate(-24 72 46)"/>
+                  <ellipse cx="72" cy="46" rx="58" ry="16" transform="rotate(-18 72 46)"/>
+                  <ellipse cx="72" cy="46" rx="58" ry="16" transform="rotate(30 72 46)"/>
+                  <ellipse cx="72" cy="46" rx="58" ry="16" transform="rotate(24 72 46)"/>
+                  <ellipse cx="72" cy="46" rx="58" ry="16" transform="rotate(18 72 46)"/>
+                </g>
+                <path class="study-ink" pathLength="100" d="M19 73Q68 60 123 15"/>
+                <circle class="study-point" cx="19" cy="73" r="3.4"/><circle class="study-point" cx="123" cy="15" r="3.4"/>
+              </svg>
+              <h3>Spatial Intelligence</h3>
+              <p>Gauge the room you need before you move.</p>
+            </li>
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <defs><path pathLength="100" id="study-pulse" d="M6 46C24 -2 34 -2 52 46S76 81 89 46 104 29 114 46Q121 61 134 46"/></defs>
+                <g class="study-echo">
+                  <path d="M6 46H138" stroke-dasharray="2 4"/>
+                  <use href="#study-pulse" transform="translate(0 6.9) scale(1 .85)"/>
+                  <use href="#study-pulse" transform="translate(0 13.8) scale(1 .7)"/>
+                  <use href="#study-pulse" transform="translate(0 20.7) scale(1 .55)"/>
+                  <use href="#study-pulse" transform="translate(0 27.6) scale(1 .4)"/>
+                  <use href="#study-pulse" transform="translate(0 34.5) scale(1 .25)"/>
+                </g>
+                <use class="study-ink" href="#study-pulse"/>
+                <circle class="study-point" cx="134" cy="46" r="3.4"/>
+              </svg>
+              <h3>Dynamic Control</h3>
+              <p>Build speed, slow down and stop on the beat.</p>
+            </li>
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <defs>
+                  <g id="study-split">
+                    <path d="M6 46C40 46 43 25 72 25S104 46 138 46M6 39C39 39 44 20 72 20S105 39 138 39M6 31C37 31 41 15 72 15S107 31 138 31M6 23C33 23 45 10 72 10S111 23 138 23"/>
+                  </g>
+                </defs>
+                <g class="study-echo">
+                  <use href="#study-split"/><use href="#study-split" transform="translate(0 92) scale(1 -1)"/>
+                  <circle cx="72" cy="46" r="12"/><circle cx="72" cy="46" r="8"/>
+                </g>
+                <path class="study-ink" pathLength="100" d="M6 46C47 46 47 62 72 62S97 46 138 46"/>
+                <circle class="study-point" cx="72" cy="46" r="3.4"/>
+              </svg>
+              <h3>Adaptability</h3>
+              <p>Miss a step and turn it into a change of direction.</p>
+            </li>
+            <li>
+              <svg viewBox="0 0 144 92" aria-hidden="true" focusable="false">
+                <defs><path pathLength="100" id="study-phrase" d="M7 57C47 89 80 1 45 12S27 109 87 63 88 -1 86 50Q85 97 137 30"/></defs>
+                <g class="study-echo">
+                  <use href="#study-phrase" x="-5" y="-5"/>
+                  <use href="#study-phrase" x="-2.5" y="-2.5"/>
+                  <use href="#study-phrase" x="2.5" y="2.5"/>
+                  <use href="#study-phrase" x="5" y="5"/>
+                  <path d="M7 57C63 97 46 -13 29 44S73 90 97 50 67 15 95 60Q114 84 137 30"/>
+                </g>
+                <use class="study-ink" href="#study-phrase"/>
+                <circle class="study-point" cx="137" cy="30" r="3.4"/>
+              </svg>
+              <h3>Improvisation</h3>
+              <p>Hear a new phrase in the music and answer it in motion.</p>
+            </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="founding-list" class="section light-background" aria-labelledby="founding-title">
+    <section id="founding-list" class="section light-background rio-contact" aria-label="Updates and inquiries" data-intake>
+      <span class="rio-stop" id="classes-interest" aria-hidden="true"></span>
+      <span class="rio-stop" id="contact" aria-hidden="true"></span>
+      <span class="rio-stop" id="membership" aria-hidden="true"></span>
+      <span class="rio-stop" id="instruction" aria-hidden="true"></span>
+      <span class="rio-stop" id="open-flow-updates" aria-hidden="true"></span>
+      <span class="rio-stop" id="space" aria-hidden="true"></span>
       <div class="container">
-        <div class="rio-founding-panel">
-          <div>
-            <p class="rio-kicker">Be here from the beginning</p>
-            <h2 id="founding-title">Join the Founding List</h2>
-            <p>Class announcements, opening updates and first access to Founding Memberships.</p>
-            <p><strong>Free to join. No payment. No commitment.</strong></p>
-            <p class="mb-0">A home for flow in Harlingen. Target opening: January 2027.</p>
+        <div class="rio-split">
+          <div class="rio-contact-art">
+            <div data-intro="founding-list">
+              <p class="rio-kicker">Rio Grande Valley, TX</p>
+              <h2>Join the<br><span>Founding List.</span></h2>
+              <p>Hear when memberships open, get dates for Open Flow nights, or choose both.</p>
+              <p class="rio-opening">Free to join. No payment or commitment.</p>
+            </div>
+            <div data-intro="classes-interest" hidden>
+              <p class="rio-kicker">Class alerts</p>
+              <h2>Choose your<br><span>first class.</span></h2>
+              <p>Choose your disciplines and the best time to meet. We’ll email you when registration opens.</p>
+              <p class="rio-opening">No payment required.</p>
+            </div>
+            <div data-intro="contact" hidden>
+              <p class="rio-kicker">Get in touch</p>
+              <h2>Talk to<br><span>Rio Flows.</span></h2>
+              <p>Ask about the gym, suggest a collaboration or tell us about a space for classes and community nights.</p>
+              <p class="rio-opening">We’ll reply by email.</p>
+            </div>
+            <svg class="rio-riverprint" viewBox="0 0 500 225" fill="none" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="tide" x1="0" y1="1" x2=".9" y2="0">
+                  <stop stop-color="#008e9d"/><stop offset=".5" stop-color="#85eee2"/><stop offset="1" stop-color="#4095b1"/>
+                </linearGradient>
+                <path id="bend" d="M-47 185C100 195 27 52 170 52S280 138 196 138 127 73 268 103 407 243 563 139"/>
+                <g id="shoal"><use href="#bend"/><use href="#bend" y="4"/><use href="#bend" y="8"/><use href="#bend" y="12"/></g>
+                <path id="bank" d="M-48 154C75 148 77 233 197 187S319 28 419 54 525 99 580 71"/>
+                <g id="delta"><use href="#bank"/><use href="#bank" y="5"/><use href="#bank" y="10"/><use href="#bank" y="15"/></g>
+              </defs>
+              <g stroke="url(#tide)" stroke-width="1.05">
+                <use href="#shoal" transform="translate(-15 -17) rotate(-6 195 100)" opacity=".26"/>
+                <use href="#shoal" transform="translate(-6 -8) rotate(-3 195 100)" opacity=".46"/>
+                <use href="#shoal" opacity=".7"/>
+                <use href="#shoal" transform="translate(7 9) rotate(3 195 100)" opacity=".44"/>
+                <use href="#shoal" transform="translate(15 19) rotate(6 195 100)" opacity=".23"/>
+                <use href="#delta" transform="translate(0 -19) rotate(2 220 80)" opacity=".28"/>
+                <use href="#delta" opacity=".55"/><use href="#delta" transform="translate(0 18) rotate(-2 220 80)" opacity=".34"/>
+              </g>
+              <use href="#bank" stroke="#a7f4e7" stroke-width="1.5"/>
+              <g stroke="#8be0d8" stroke-opacity=".36" stroke-width="6" fill="#edfffc" paint-order="stroke">
+                <circle cx="197" cy="187" r="3"/><circle cx="419" cy="54" r="3"/><circle cx="170" cy="52" r="3"/>
+              </g>
+            </svg>
           </div>
-          <div id="founding-signup" class="rio-signup-slot">
-            <!-- Managed in MailerLite. Keep one inline embed; Join links scroll here.
-                 Confirm the Founding List group and double opt-in settings in MailerLite. -->
-            <div class="ml-embedded" data-form="IpSPYP"></div>
-            <p class="rio-signup-note">By joining, you’ll receive Rio Flows class announcements, opening updates and founding membership news. Unsubscribe anytime.</p>
-            <noscript><p>Please enable JavaScript to load the signup form, or message us on <a href="https://www.instagram.com/therioflows/" target="_blank" rel="noopener noreferrer">Instagram</a> for help joining.</p></noscript>
+          <div class="rio-intake">
+            <nav class="rio-choices" aria-label="Choose a topic">
+              <a href="#founding-list" data-route="founding-list" aria-current="true"><i class="bi bi-people" aria-hidden="true"></i><span>Gym &amp; events</span></a>
+              <a href="#classes-interest" data-route="classes-interest"><i class="bi bi-calendar2-week" aria-hidden="true"></i><span>Classes</span></a>
+              <a href="#contact" data-route="contact"><i class="bi bi-chat-dots" aria-hidden="true"></i><span>Ask us</span></a>
+            </nav>
+            <noscript><p>Enable JavaScript to switch forms, or <a href="https://www.instagram.com/therioflows/">contact us on Instagram</a>.</p></noscript>
+            <form data-panel="founding-list" class="rio-form" method="post" action="https://submit-form.com/177Ye2q6F" aria-label="Founding List">
+              <input type="hidden" name="inquiry" value="Founding List">
+              <input type="hidden" name="_email.subject" value="The Rio Flows | Founding List">
+              <input class="rio-trap" type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Leave empty">
+              <label>Email me about<select name="updates"><option>Gym opening and Open Flow</option><option>Gym opening &amp; membership</option><option>Open Flow nights only</option></select></label>
+              <div class="rio-pair">
+                <label>Name <span>(optional)</span><input type="text" name="name" autocomplete="name" maxlength="100"></label>
+                <label>Email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+              </div>
+              <div class="rio-pair">
+                <label>ZIP code <span>(optional)</span><input name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" title="Enter a five-digit ZIP code." placeholder="Where you live"></label>
+                <label>Likely visits <span>(optional)</span><select name="frequency"><option value="">Not sure yet</option><option>Occasional drop-ins</option><option>Once a week</option><option>2–3 times a week</option><option>4+ times a week</option></select></label>
+              </div>
+              <input type="hidden" name="email_permission" value="Selected gym or Open Flow updates only">
+              <small class="rio-permission">We’ll only email you about your selection. Reply “stop” to opt out.</small>
+              <button class="rio-button" type="submit">Join the list</button>
+              <output role="status" aria-live="polite" aria-atomic="true"></output>
+            </form>
+            <form data-panel="classes-interest" class="rio-form" method="post" action="https://submit-form.com/177Ye2q6F" aria-label="Class alerts" hidden>
+              <input type="hidden" name="inquiry" value="Class alerts">
+              <input type="hidden" name="_email.subject" value="The Rio Flows | Class alerts">
+              <input class="rio-trap" type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Leave empty">
+              <fieldset class="rio-interests"><legend>Which classes interest you? <span>Pick one or more.</span></legend><div><label><input type="checkbox" name="disciplines" value="Staff"><span>Staff</span></label><label><input type="checkbox" name="disciplines" value="Mace"><span>Mace</span></label><label><input type="checkbox" name="disciplines" value="Pole"><span>Pole</span></label><label><input type="checkbox" name="disciplines" value="Saber"><span>Saber</span></label><label><input type="checkbox" name="disciplines" value="Dance"><span>Dance</span></label><label><input type="checkbox" name="disciplines" value="Poi"><span>Poi</span></label><label><input type="checkbox" name="disciplines" value="Mobility"><span>Mobility</span></label><label><input type="checkbox" name="disciplines" value="Other"><span>Other</span></label></div></fieldset>
+              <label data-other hidden>What would you like to try?<input type="text" name="other_class" maxlength="100" disabled></label>
+              <div class="rio-pair">
+                <label>Name <span>(optional)</span><input type="text" name="name" autocomplete="name" maxlength="100"></label>
+                <label>Email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+              </div>
+              <div class="rio-pair">
+                <label>ZIP code <span>(optional)</span><input name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" title="Enter a five-digit ZIP code." placeholder="Where you live"></label>
+                <label>Best time <span>(optional)</span><select name="availability"><option value="">Flexible</option><option>Weekday mornings</option><option>Weekday afternoons</option><option>Weekday evenings</option><option>Weekend mornings</option><option>Weekend afternoons</option><option>Weekend evenings</option></select></label>
+              </div>
+              <label class="rio-check"><input type="checkbox" name="also_gym" value="Yes">Also send me founding membership updates</label>
+              <small class="rio-permission">We’ll only email you about your selections. Reply “stop” to opt out.</small>
+              <button class="rio-button" type="submit">Get class alerts</button>
+              <output role="status" aria-live="polite" aria-atomic="true"></output>
+            </form>
+            <form data-panel="contact" class="rio-form" method="post" action="https://submit-form.com/177Ye2q6F" aria-label="General inquiry" hidden>
+              <input type="hidden" name="inquiry" value="General inquiry">
+              <input type="hidden" name="_email.subject" value="The Rio Flows | General inquiry">
+              <input class="rio-trap" type="text" name="_honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="Leave empty">
+              <label>Topic<select name="topic"><option>General question</option><option>Gym membership</option><option>Classes &amp; instruction</option><option>Offer a space</option><option>Community partnership</option></select></label>
+              <div class="rio-pair">
+                <label>Name<input type="text" name="name" autocomplete="name" maxlength="100" required></label>
+                <label>Email<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+              </div>
+              <label>Message<textarea name="message" rows="3" maxlength="2500" placeholder="How can we help?" required></textarea></label>
+              <button class="rio-button" type="submit">Send message</button>
+              <output role="status" aria-live="polite" aria-atomic="true"></output>
+            </form>
           </div>
         </div>
-
-        <article class="rio-community-tile" aria-labelledby="connect-title">
-          <div>
-            <h3 id="connect-title"><i class="bi bi-play-circle rio-icon" aria-hidden="true"></i>Flow in the wild.</h3>
-            <p>Real practice. Fresh ideas. Follow the movement and meet the community taking shape.</p>
-          </div>
-          <div class="rio-socials" aria-label="Social media">
-            <a href="https://www.instagram.com/therioflows/" target="_blank" rel="noopener noreferrer" aria-label="The Rio Flows on Instagram" title="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
-            <a href="https://www.tiktok.com/@the.rio.flows" target="_blank" rel="noopener noreferrer" aria-label="The Rio Flows on TikTok" title="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
-            <a href="https://www.facebook.com/therioflows" target="_blank" rel="noopener noreferrer" aria-label="The Rio Flows on Facebook" title="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
-          </div>
-        </article>
       </div>
     </section>
 
     <section id="questions" class="section" aria-labelledby="questions-title">
-      <div class="container">
-        <div class="rio-section-heading"><h2 id="questions-title"><span class="rio-accent">Curious?</span> Start here.</h2></div>
-        <div class="row g-4 gx-lg-5 rio-faq-row">
-          <div class="col-lg-5">
-            <figure class="rio-photo" data-image-slot>
-              <img src="assets/img/community-welcome.png" alt="Concept of a relaxed conversation between movement practitioners in a studio" loading="lazy" decoding="async" onerror="this.closest('[data-image-slot]').hidden=true">
-            </figure>
+          <div class="container rio-faq-grid">
+            <div class="rio-faq-intro">
+              <h2 id="questions-title"><span class="rio-accent">Curious?</span><br>Start here.</h2>
+              <p>Have a different question?</p>
+              <a class="rio-button rio-outline" href="#contact">Ask us</a>
+            </div>
+            <div>
+              <details>
+                <summary>Where can I join a session?</summary>
+                <p>We’re looking for pop-up spaces in the Rio Grande Valley while we work toward a permanent gym. We’ll share the address and signup details with each class announcement.</p>
+                <a class="rio-button rio-outline" href="#space">Offer a space</a>
+              </details>
+              <details>
+                <summary>What does joining the Founding List mean?</summary>
+                <p>It’s a free way to hear about the gym opening and membership options. It doesn’t reserve a membership or commit you to a payment.</p>
+                <a class="rio-button rio-outline" href="#founding-list">Join the list</a>
+              </details>
+              <details>
+                <summary>Do I need experience or my own equipment?</summary>
+                <p>Our foundations classes will start from scratch, with shared equipment provided. If a session calls for anything extra, we’ll list it before you register.</p>
+                <a class="rio-button rio-outline" href="#instruction">Ask about a class</a>
+              </details>
+              <details>
+                <summary>Will I be able to practice on my own?</summary>
+                <p>Yes. Open practice will be part of the gym. When classes are in session, you’ll be able to use the rest of the floor. Some equipment will require a skills check.</p>
+                <a class="rio-button rio-outline" href="#membership">Ask about access</a>
+              </details>
+              <details>
+                <summary>Can I perform or teach with The Rio Flows?</summary>
+                <p>We’re meeting local performers and instructors now. Send a sample of your work or an idea for a workshop. You can apply for either role or both.</p>
+                <a class="rio-button rio-outline" href="artists.html#apply">Perform or teach</a>
+              </details>
+            </div>
           </div>
-          <div class="col-lg-7">
-            <details>
-              <summary>What does a flow class actually involve?</summary>
-              <p>Expect focused practice with a movement pattern or tool, then opportunities to connect skills and explore variations. Each class page will explain its format, level and focus.</p>
-            </details>
-            <details>
-              <summary>Can I start if I’m new to flow or returning to fitness?</summary>
-              <p>That’s the intention behind our introductory sessions. Start with manageable movements and build at your own pace. If you have an access need or aren’t sure a class suits you, message us before booking so we can discuss the session.</p>
-            </details>
-            <details>
-              <summary>Do I need to own a staff, mace or other equipment?</summary>
-              <p>We provide equipment for use at the gym. Select equipment will also be available to purchase for your own practice at home.</p>
-            </details>
-            <details>
-              <summary>Can I practice independently at the gym?</summary>
-              <p>Yes. Open-floor practice is central to Rio Flows. Classes may use part of the floor while the rest remains available for practice. Access depends on your membership and any equipment-specific skills requirements.</p>
-            </details>
-            <details>
-              <summary>Can I teach or host a workshop with Rio Flows?</summary>
-              <p>We’re connecting with movement artists and instructors. Send us a message on Instagram with your discipline, teaching experience and workshop idea.</p>
-            </details>
-          </div>
-        </div>
-      </div>
-    </section>
+        </section>
 
   </main>
 
-  <footer id="footer" class="footer position-relative light-background">
-    <div class="container copyright text-center">
-      <p>© <span>2026</span> <strong class="px-1 sitename">The Rio Flows</strong> <span>All Rights Reserved</span><br>
-        Powered by <a href="https://farodigitalstudio.com" target="_blank" rel="noopener">Faro Digital Studio</a></p>
+  <footer id="footer" class="rio-footer">
+    <div class="container">
+      <div class="rio-foot-row">
+        <div>
+          <a href="#hero" class="rio-signature" aria-label="The Rio Flows home">
+            <img src="assets/img/1.png" alt="" width="48" height="48">
+            <span>The Rio Flows</span>
+          </a>
+          <p>Flow arts &amp; movement gym<br>Rio Grande Valley, TX</p>
+        </div>
+        <nav aria-label="Community">
+          <a href="#open-flow">Open Flow</a>
+          <a href="#philosophy">Philosophy</a>
+          <a href="#questions">FAQs</a>
+        </nav>
+        <nav aria-label="Get involved">
+          <a href="classes.html#teach">Teach with us</a>
+          <a href="artists.html#perform">Apply to perform</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="rio-socials" aria-label="Social media">
+          <a href="https://www.instagram.com/therioflows/" target="_blank" rel="noopener noreferrer" aria-label="The Rio Flows on Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.tiktok.com/@the.rio.flows" target="_blank" rel="noopener noreferrer" aria-label="The Rio Flows on TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/therioflows" target="_blank" rel="noopener noreferrer" aria-label="The Rio Flows on Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="rio-credits">
+        <span>© 2026 The Rio Flows. All rights reserved.</span>
+        <span>Powered by <a href="https://farodigitalstudio.com" target="_blank" rel="noopener">Faro Digital Studio</a></span>
+      </div>
     </div>
   </footer>
-
-  <a href="#hero" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
-  <!-- Keep these vendors while using the supplied, unchanged Mentor main.js. -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
-  <script>
-    // Keep the existing menu behavior and expose its state to assistive technology.
-    (() => {
-      const toggle = document.querySelector('.mobile-nav-toggle');
-      const syncMenu = () => {
-        const open = document.body.classList.contains('mobile-nav-active');
-        toggle.setAttribute('aria-expanded', String(open));
-        toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-      };
-      new MutationObserver(syncMenu).observe(document.body, {attributes:true, attributeFilter:['class']});
-      document.addEventListener('keydown', event => {
-        if (event.key === 'Escape' && document.body.classList.contains('mobile-nav-active')) {
-          toggle.click(); toggle.focus();
-        }
-      });
-    })();
-  </script>
 </body>
 </html>
