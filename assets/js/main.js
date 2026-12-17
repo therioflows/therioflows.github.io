@@ -99,6 +99,8 @@ const rioAnalytics = (() => {
       track('rio_path_select',{discipline:button.dataset.discipline, placement});
     } else if (button.hasAttribute('data-book-artist')) {
       track('rio_artist_request',{artist_id:button.hash.slice(1), placement});
+    } else if (button.dataset.partner) {
+      track('rio_partner_click',{partner:button.dataset.partner, placement});
     } else if (button.matches('.rio-socials a, .rio-profile a[href^="https"]')) {
       const network = ['instagram','facebook','tiktok'].find(id => button.hostname.includes(id)) || 'other';
       track('rio_social_click',{network, placement});
@@ -348,7 +350,7 @@ const rioAnalytics = (() => {
     const planner = booking.querySelector('.rio-planner');
     planner.hidden = planner.disabled = format !== 'Live performance';
     if (!planner.hidden) plan();
-    const topic = section.querySelector('[data-intro="booking"]');
+    const topic = section.querySelector('.rio-contact-art [data-intro="booking"]');
     topic.querySelector('h2').innerHTML = format === 'Group workshop' ?
       'Host a<br><span>workshop.</span>' : 'Bring flow to<br><span>your event.</span>';
     topic.querySelector('h2 + p').textContent = format === 'Group workshop' ?

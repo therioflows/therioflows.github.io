@@ -264,7 +264,7 @@ h6 {
   background: color-mix(in srgb, var(--accent-color), transparent 15%);
 }
 
-@media (max-width: 1200px) {
+@media (max-width: 1199.98px) {
   .header .logo {
     order: 1;
   }
@@ -2431,6 +2431,12 @@ body.rio-site > main { flex:1 0 auto; }
 .rio-site .rio-contact-art { background:radial-gradient(ellipse at 10% 95%,#174954,transparent 70%),#1d252f; }
 .rio-riverprint { margin-left:calc(-1 * clamp(30px,3.3vw,54px)); margin-right:calc(-1 * clamp(30px,3.3vw,54px)); }
 #booking .rio-riverprint { max-height:375px; }
+.rio-event-help { display:grid; grid-template-columns:auto auto; align-items:center; justify-content:center;
+  gap:16px; margin:24px 0 0; color:#41565b; font-size:15px; }
+.rio-event-help .rio-button { font-size:14px; padding:9px 18px; min-height:44px; }
+@media (max-width:575px) {
+  .rio-event-help { grid-template-columns:1fr; justify-items:center; gap:10px; }
+}
 .rio-site .rio-contact-art .rio-kicker { color:#a1e3df; }
 .rio-site .rio-intake { min-width:0; }
 .rio-contact-art>div { margin-bottom:14px; }

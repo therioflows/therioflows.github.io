@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" fill="none">
+<defs>
+  <linearGradient id="cloth" x1=".04" y1=".22" x2="1" y2=".87">
+    <stop stop-color="#18252a"/><stop offset=".19" stop-color="#30434a"/><stop offset=".38" stop-color="#1e2e36"/><stop offset=".7" stop-color="#203039"/><stop offset=".85" stop-color="#182933"/><stop offset="1" stop-color="#2b4046"/>
+  </linearGradient>
+  <linearGradient id="crease"><stop stop-color="#10191c" stop-opacity="0"/><stop offset=".43" stop-color="#09171d" stop-opacity=".65"/><stop offset=".74" stop-color="#9caab4" stop-opacity=".11"/><stop offset="1" stop-color="#bbc3c5" stop-opacity="0"/></linearGradient>
+  <linearGradient id="water" x1="0" y1=".2" x2="1" y2=".8">
+    <stop stop-color="#85dace"/><stop offset=".42" stop-color="#d7ffed"/><stop offset="1" stop-color="#51c4d4"/>
+  </linearGradient>
+  <path id="tee" d="M277 31Q320 51 363 31L445 61Q458 74 506 154L441 189L422 156L425 249Q428 324 430 354Q326 367 210 354L215 249L218 155L199 189L134 154Q177 78 195 61Z"/>
+  <clipPath id="shape"><use href="#tee"/></clipPath>
+  <filter id="shadow" x="-35%" y="-30%" width="170%" height="170%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<use href="#tee" fill="#193943" opacity=".26" filter="url(#shadow)" transform="translate(1 10)"/>
+<use href="#tee" fill="url(#cloth)" stroke="#22323d" stroke-width="1.5"/>
+<g clip-path="url(#shape)">
+  <path d="M193 61Q208 77 218 155L189 198 109 154Z" fill="#1a262f" opacity=".32"/>
+  <path d="M446 61Q428 80 422 155L445 199 540 160Z" fill="#48565f" opacity=".2"/>
+  <path d="M135 147L201 182M438 182L505 147M207 345Q319 357 432 345M194 61Q214 92 218 155M445 61Q429 87 422 155" stroke="#111c22" stroke-width="2" opacity=".7"/>
+  <path d="M136 145L202 180M437 180L504 145M206 343Q318 355 431 343M196 61Q216 92 220 155M443 61Q427 87 420 155" stroke="#b3d1d4" stroke-width=".65" opacity=".27"/>
+  <g opacity=".76"><g transform="translate(0 0)"><path d="M180 195L236 101Q213 187 253 351L208 367Z" fill="url(#crease)"/><path d="M184 115L232 151L160 168Z" fill="url(#crease)" opacity=".6"/><path d="M248 356Q236 268 277 201L272 361Z" fill="url(#crease)" opacity=".46"/></g><g transform="translate(640) scale(-1 1)"><path d="M180 195L236 101Q213 187 253 351L208 367Z" fill="url(#crease)"/><path d="M184 115L232 151L160 168Z" fill="url(#crease)" opacity=".6"/><path d="M248 356Q236 268 277 201L272 361Z" fill="url(#crease)" opacity=".46"/></g></g>
+  <path d="M271 32Q320 13 369 32L361 45Q320 39 278 47Z" fill="#091419"/><path d="M273 30Q320 59 367 30" stroke="#101b21" stroke-width="9"/><path d="M273 34Q320 63 367 34" stroke="#4a5f64" stroke-width="1"/><g stroke="url(#water)" stroke-width="1.12"><path opacity="0.488" transform="rotate(-20.8 320 159)" d="M242 172C269 163 308 193 340 152S296 100 298 142 368 192 399 160"/>
+<path opacity="0.552" transform="rotate(-18.2 320 159)" d="M242 172C269 166 308 193 340 152S296 99 298 142 368 194 399 160"/>
+<path opacity="0.616" transform="rotate(-15.600000000000001 320 159)" d="M242 172C269 169 308 193 340 152S296 98 298 142 368 196 399 160"/>
+<path opacity="0.680" transform="rotate(-13.0 320 159)" d="M242 172C269 172 308 193 340 152S296 97 298 142 368 198 399 160"/>
+<path opacity="0.744" transform="rotate(-10.4 320 159)" d="M242 172C269 175 308 193 340 152S296 96 298 142 368 200 399 160"/>
+<path opacity="0.808" transform="rotate(-7.800000000000001 320 159)" d="M242 172C269 178 308 193 340 152S296 95 298 142 368 202 399 160"/>
+<path opacity="0.872" transform="rotate(-5.2 320 159)" d="M242 172C269 181 308 193 340 152S296 94 298 142 368 204 399 160"/>
+<path opacity="0.936" transform="rotate(-2.6 320 159)" d="M242 172C269 184 308 193 340 152S296 93 298 142 368 206 399 160"/>
+<path opacity="1.000" transform="rotate(0.0 320 159)" d="M242 172C269 187 308 193 340 152S296 92 298 142 368 208 399 160"/>
+<path opacity="0.936" transform="rotate(2.6 320 159)" d="M242 172C269 190 308 193 340 152S296 91 298 142 368 210 399 160"/>
+<path opacity="0.872" transform="rotate(5.2 320 159)" d="M242 172C269 193 308 193 340 152S296 90 298 142 368 212 399 160"/>
+<path opacity="0.808" transform="rotate(7.800000000000001 320 159)" d="M242 172C269 196 308 193 340 152S296 89 298 142 368 214 399 160"/>
+<path opacity="0.744" transform="rotate(10.4 320 159)" d="M242 172C269 199 308 193 340 152S296 88 298 142 368 216 399 160"/>
+<path opacity="0.680" transform="rotate(13.0 320 159)" d="M242 172C269 202 308 193 340 152S296 87 298 142 368 218 399 160"/>
+<path opacity="0.616" transform="rotate(15.600000000000001 320 159)" d="M242 172C269 205 308 193 340 152S296 86 298 142 368 220 399 160"/>
+<path opacity="0.552" transform="rotate(18.2 320 159)" d="M242 172C269 208 308 193 340 152S296 85 298 142 368 222 399 160"/>
+<path opacity="0.488" transform="rotate(20.8 320 159)" d="M242 172C269 211 308 193 340 152S296 84 298 142 368 224 399 160"/>
+</g>
+  <circle cx="320" cy="157" r="83" stroke="#d0faf5" stroke-width=".8" stroke-dasharray="1 5.5"/>
+  <circle cx="320" cy="80" r="3" fill="#f3c997"/>
+  <text text-anchor="middle" x="320" y="261" font-family="Arial,sans-serif" font-weight="600" font-size="8.3" letter-spacing="3" fill="#bdede7">THE RIO FLOWS</text></g>
+</svg>

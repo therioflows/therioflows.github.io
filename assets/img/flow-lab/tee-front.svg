@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 390" fill="none">
+<defs>
+  <linearGradient id="cloth" x1=".04" y1=".22" x2="1" y2=".87">
+    <stop stop-color="#18252a"/><stop offset=".19" stop-color="#30434a"/><stop offset=".38" stop-color="#1e2e36"/><stop offset=".7" stop-color="#203039"/><stop offset=".85" stop-color="#182933"/><stop offset="1" stop-color="#2b4046"/>
+  </linearGradient>
+  <linearGradient id="crease"><stop stop-color="#10191c" stop-opacity="0"/><stop offset=".43" stop-color="#09171d" stop-opacity=".65"/><stop offset=".74" stop-color="#9caab4" stop-opacity=".11"/><stop offset="1" stop-color="#bbc3c5" stop-opacity="0"/></linearGradient>
+  <linearGradient id="water" x1="0" y1=".2" x2="1" y2=".8">
+    <stop stop-color="#85dace"/><stop offset=".42" stop-color="#d7ffed"/><stop offset="1" stop-color="#51c4d4"/>
+  </linearGradient>
+  <path id="tee" d="M277 31Q320 51 363 31L445 61Q458 74 506 154L441 189L422 156L425 249Q428 324 430 354Q326 367 210 354L215 249L218 155L199 189L134 154Q177 78 195 61Z"/>
+  <clipPath id="shape"><use href="#tee"/></clipPath>
+  <filter id="shadow" x="-35%" y="-30%" width="170%" height="170%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<use href="#tee" fill="#193943" opacity=".26" filter="url(#shadow)" transform="translate(1 10)"/>
+<use href="#tee" fill="url(#cloth)" stroke="#22323d" stroke-width="1.5"/>
+<g clip-path="url(#shape)">
+  <path d="M193 61Q208 77 218 155L189 198 109 154Z" fill="#1a262f" opacity=".32"/>
+  <path d="M446 61Q428 80 422 155L445 199 540 160Z" fill="#48565f" opacity=".2"/>
+  <path d="M135 147L201 182M438 182L505 147M207 345Q319 357 432 345M194 61Q214 92 218 155M445 61Q429 87 422 155" stroke="#111c22" stroke-width="2" opacity=".7"/>
+  <path d="M136 145L202 180M437 180L504 145M206 343Q318 355 431 343M196 61Q216 92 220 155M443 61Q427 87 420 155" stroke="#b3d1d4" stroke-width=".65" opacity=".27"/>
+  <g opacity=".76"><g transform="translate(0 0)"><path d="M180 195L236 101Q213 187 253 351L208 367Z" fill="url(#crease)"/><path d="M184 115L232 151L160 168Z" fill="url(#crease)" opacity=".6"/><path d="M248 356Q236 268 277 201L272 361Z" fill="url(#crease)" opacity=".46"/></g><g transform="translate(640) scale(-1 1)"><path d="M180 195L236 101Q213 187 253 351L208 367Z" fill="url(#crease)"/><path d="M184 115L232 151L160 168Z" fill="url(#crease)" opacity=".6"/><path d="M248 356Q236 268 277 201L272 361Z" fill="url(#crease)" opacity=".46"/></g></g>
+  <path d="M271 32Q320 13 369 32L361 45Q320 39 278 47Z" fill="#091419"/><path d="M272 31Q282 94 320 92Q359 94 368 31Z" fill="#0e161f"/>
+  <path d="M277 31Q320 54 363 31" stroke="#31444c" stroke-width="8"/>
+  <rect x="310" y="44" width="20" height="13" rx="1" fill="#b5c0c0"/><path d="M313 48H327M313 51H324" stroke="#647379"/>
+  <path d="M272 31C283 96 358 96 368 31" stroke="#32434b" stroke-width="11"/><path d="M267 34C279 102 361 102 373 34" stroke="#0b1d24" stroke-width="1.6"/><g fill="#a8e9df" transform="translate(360 113) scale(.029)"><path d="M 436.669,938.718 C 286.326,915.755 161.140,826.936 96.242,697.186 C 46.183,597.104 37.575,490.208 70.444,376.818 L 75.630,358.929 L 92.272,352.510 C 176.075,320.186 264.107,306.394 370.280,308.954 C 434.304,310.498 466.423,314.514 515.633,327.126 C 605.252,350.095 638.729,379.921 612.221,413.179 C 594.639,435.238 549.229,450.319 445.205,468.645 C 315.438,491.506 261.332,514.441 250.300,551.264 C 239.490,587.342 272.959,615.105 377.760,656.996 C 493.070,703.087 547.244,744.014 599.686,824.652 C 614.207,846.980 649.164,912.098 649.164,916.819 C 649.164,920.176 629.633,926.067 591.504,934.208 C 554.775,942.051 473.911,944.406 436.669,938.718 Z"/><path d="M 813.631,772.871 C 744.211,706.601 649.931,660.447 496.441,617.590 C 464.149,608.573 430.846,598.075 422.433,594.261 C 377.458,573.868 387.191,542.699 442.340,530.510 C 451.992,528.377 483.579,523.129 512.535,518.848 C 626.068,502.064 690.631,479.700 730.184,443.457 C 798.575,380.790 747.512,308.394 600.305,259.319 C 529.731,235.791 465.728,226.690 372.145,226.874 C 283.170,227.049 222.047,235.683 152.871,257.846 C 135.682,263.353 121.133,267.373 120.540,266.780 C 116.944,263.184 159.562,209.065 185.676,184.065 C 256.423,116.338 339.018,75.869 436.917,60.966 C 475.795,55.048 547.964,57.445 588.026,65.986 C 704.613,90.843 809.974,162.490 876.036,261.838 C 979.430,417.331 974.549,617.875 863.753,766.454 C 838.047,800.925 842.431,800.364 813.631,772.871 Z"/>
+</g></g>
+</svg>
